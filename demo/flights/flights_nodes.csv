@@ -1,0 +1,452 @@
+index,label,X,Y,group,airport,city,country,flights,size,degree
+BIKF,KEF,-22.6056,63.985001,Europe,Keflavik International Airport,Reykjavík,Iceland,2036,45.12206,30
+CYCD,YCD,-123.869863,49.05497,North America,Nanaimo Airport,Nanaimo,Canada,238,15.42725,1
+CYHM,YHM,-79.929416,43.171308,North America,John C. Munro Hamilton International Airport,Hamilton,Canada,403,20.07486,6
+CYHU,YHU,-73.416901,45.517502,North America,Montréal / Saint-Hubert Metropolitan Airport,Montréal,Canada,206,14.3527,3
+CYMX,YMX,-74.038696,45.679501,North America,Montreal Mirabel International Airport,Montréal,Canada,190,13.78405,5
+CYOW,YOW,-75.669197,45.322498,North America,Ottawa Macdonald-Cartier International Airport,Ottawa,Canada,1790,42.30839,13
+CYQB,YQB,-71.393303,46.7911,North America,Quebec Jean Lesage International Airport,Quebec,Canada,102,10.0995,2
+CYQQ,YQQ,-124.887001,49.7108,North America,Comox Valley International Airport / CFB Comox,Comox,Canada,86,9.27362,1
+CYQY,YQY,-60.049759,46.161072,North America,Sydney / J.A. Douglas McCurdy Airport,Sydney,Canada,45,6.7082,1
+CYTZ,YTZ,-79.39553,43.627852,North America,Billy Bishop Toronto City Airport,Toronto,Canada,714,26.72078,6
+CYUL,YUL,-73.742294,45.467837,North America,Montreal / Pierre Elliott Trudeau International Airport,Montréal,Canada,4066,63.76519,31
+CYVR,YVR,-123.183998,49.193901,North America,Vancouver International Airport,Vancouver,Canada,7556,86.92526,42
+CYXE,YXE,-106.700793,52.170723,North America,Saskatoon John G. Diefenbaker International Airport,Saskatoon,Canada,431,20.76054,4
+CYXX,YXX,-122.361,49.025299,North America,Abbotsford International Airport,Abbotsford,Canada,249,15.77973,2
+CYYB,YYB,-79.422798,46.363602,North America,North Bay Jack Garland Airport,North Bay,Canada,43,6.55744,1
+CYYC,YYC,-114.009933,51.118822,North America,Calgary International Airport,Calgary,Canada,4860,69.7137,28
+CYYJ,YYJ,-123.427792,48.647201,North America,Victoria International Airport,Victoria,Canada,1141,33.77869,5
+CYYT,YYT,-52.7519,47.618599,North America,St. John's International Airport,St. John's,Canada,88,9.38083,1
+CYYZ,YYZ,-79.629421,43.675935,North America,Toronto Pearson International Airport,Toronto,Canada,11950,109.31606,72
+DAAG,ALG,3.214531,36.693886,Africa,Houari Boumediene Airport,Algiers,Algeria,1915,43.76071,16
+EBAW,ANR,4.463153,51.190667,Europe,Antwerp International Airport (Deurne),Antwerp,Belgium,83,9.11043,2
+EBBR,BRU,4.48444,50.901402,Europe,Brussels Airport,Zaventem,Belgium,6087,78.01923,49
+EBCI,CRL,4.459562,50.461963,Europe,Brussels South Charleroi Airport,Charleroi,Belgium,1759,41.94043,27
+EBLG,LGG,5.443897,50.638574,Europe,Liège Airport,Grâce-Hollogne,Belgium,638,25.25866,15
+EDDB,BER,13.502341,52.361738,Europe,Berlin Brandenburg Airport,Berlin,Germany,3679,60.65476,40
+EDDC,DRS,13.767831,51.134123,Europe,Dresden Airport,Dresden,Germany,836,28.91366,8
+EDDF,FRA,8.55835,50.026706,Europe,Frankfurt Main Airport,Frankfurt am Main,Germany,20597,143.51655,103
+EDDG,FMO,7.688482,52.133816,Europe,Münster Osnabrück Airport,Greven,Germany,105,10.24695,1
+EDDH,HAM,9.98823,53.630402,Europe,Hamburg Helmut Schmidt Airport,Hamburg,Germany,8214,90.63112,45
+EDDK,CGN,7.14274,50.865898,Europe,Cologne Bonn Airport,Köln (Cologne),Germany,4825,69.46222,39
+EDDL,DUS,6.76678,51.289501,Europe,Düsseldorf Airport,Düsseldorf,Germany,8390,91.59694,48
+EDDM,MUC,11.7861,48.353802,Europe,Munich Airport,Munich,Germany,18134,134.66254,92
+EDDN,NUE,11.078056,49.498699,Europe,Nuremberg Airport,Nuremberg,Germany,1094,33.07567,12
+EDDP,LEJ,12.232705,51.420657,Europe,Leipzig/Halle Airport,Schkeuditz,Germany,665,25.78759,11
+EDDR,SCN,7.109735,49.214545,Europe,Saarbrücken Airport,Saarbrücken,Germany,123,11.09054,2
+EDDS,STR,9.22196,48.689899,Europe,Stuttgart Airport,Stuttgart,Germany,3975,63.0476,33
+EDDV,HAJ,9.68508,52.461102,Europe,Hannover Airport,Hannover,Germany,2069,45.48626,15
+EDDW,BRE,8.78932,53.046786,Europe,Bremen Airport,Bremen,Germany,887,29.78255,7
+EDFH,HHN,7.261734,49.946353,Europe,Frankfurt-Hahn Airport,Frankfurt am Main (Lautzenhausen),Germany,62,7.87401,2
+EDJA,FMM,10.238248,47.988092,Europe,Memmingen Allgau Airport,Memmingen,Germany,47,6.85565,1
+EDLP,PAD,8.617459,51.612527,Europe,Paderborn Lippstadt Airport,Büren,Germany,45,6.7082,1
+EDLV,NRN,6.141228,51.601362,Europe,Weeze (Niederrhein) Airport,Weeze,Germany,106,10.29563,3
+EDLW,DTM,7.61224,51.518299,Europe,Dortmund Airport,Dortmund,Germany,493,22.2036,7
+EDSB,FKB,8.0805,48.7794,Europe,Karlsruhe Baden-Baden Airport,Rheinmünster,Germany,77,8.77496,2
+EDXW,GWT,8.34047,54.9132,Europe,Westerland Sylt Airport,Sylt,Germany,80,8.94427,1
+EETN,TLL,24.83264,59.413246,Europe,Lennart Meri Tallinn Airport,Tallinn,Estonia,1115,33.39162,11
+EFHK,HEL,24.963341,60.318363,Europe,Helsinki Vantaa Airport,Helsinki (Vantaa),Finland,7266,85.24084,48
+EFMA,MHQ,19.898199,60.1222,Europe,Mariehamn Airport,Mariehamn,Finland,143,11.95826,2
+EFOU,OUL,25.354601,64.930099,Europe,Oulu Airport,Oulu / Oulunsalo,Finland,534,23.10844,1
+EFTP,TMP,23.604401,61.414101,Europe,Tampere-Pirkkala Airport,Tampere / Pirkkala,Finland,102,10.0995,1
+EFTU,TKU,22.2628,60.514099,Europe,Turku Airport,Turku,Finland,286,16.91153,3
+EGAA,BFS,-6.21583,54.657501,Europe,Belfast International Airport,Belfast,United Kingdom,1641,40.50926,15
+EGAC,BHD,-5.8725,54.618099,Europe,George Best Belfast City Airport,Belfast,United Kingdom,949,30.80584,14
+EGBB,BHX,-1.74803,52.453899,Europe,Birmingham Airport,"Birmingham, West Midlands",United Kingdom,2903,53.8795,26
+EGCC,MAN,-2.279521,53.349375,Europe,Manchester Airport,"Manchester, Greater Manchester",United Kingdom,6450,80.31189,49
+EGEC,CAL,-5.68639,55.437199,Europe,Campbeltown Airport,Campbeltown,United Kingdom,43,6.55744,1
+EGFF,CWL,-3.34333,51.396702,Europe,Cardiff International Airport,Cardiff,United Kingdom,124,11.13553,1
+EGGD,BRS,-2.716453,51.382326,Europe,Bristol Airport,Bristol,United Kingdom,2314,48.10405,25
+EGGP,LPL,-2.849637,53.334863,Europe,Liverpool John Lennon Airport,Liverpool,United Kingdom,1546,39.31921,17
+EGGW,LTN,-0.368333,51.874699,Europe,London Luton Airport,"Luton, Luton",United Kingdom,5062,71.14773,46
+EGHH,BOH,-1.839576,50.780483,Europe,Bournemouth Airport,Bournemouth,United Kingdom,72,8.48528,2
+EGHI,SOU,-1.3568,50.950298,Europe,Southampton Airport,Southampton,United Kingdom,191,13.82027,2
+EGJA,ACI,-2.21472,49.706104,Europe,Alderney Airport,Saint Anne,Guernsey,238,15.42725,2
+EGJB,GCI,-2.60197,49.435001,Europe,Guernsey Airport,Saint Peter Port,Guernsey,325,18.02776,2
+EGJJ,JER,-2.19551,49.207901,Europe,Jersey Airport,St. Peter,Jersey,792,28.14249,7
+EGKK,LGW,-0.185739,51.148744,Europe,London Gatwick Airport,London,United Kingdom,13249,115.1043,85
+EGLC,LCY,0.055278,51.505299,Europe,London City Airport,London,United Kingdom,3058,55.29919,15
+EGLL,LHR,-0.459909,51.470748,Europe,London Heathrow Airport,London,United Kingdom,26495,162.77285,103
+EGMC,SEN,0.693627,51.570562,Europe,London Southend Airport,"Southend-on-Sea, Essex",United Kingdom,897,29.94996,13
+EGNJ,HUY,-0.34954,53.576152,Europe,Humberside Airport,"Grimsby, Lincolnshire",United Kingdom,160,12.64911,1
+EGNM,LBA,-1.66057,53.865898,Europe,Leeds Bradford Airport,"Leeds, West Yorkshire",United Kingdom,325,18.02776,6
+EGNS,IOM,-4.623871,54.083081,Europe,Isle of Man Airport,"Castletown, Rushen",Isle of Man,314,17.72005,4
+EGNT,NCL,-1.689577,55.037958,Europe,Newcastle International Airport,"Newcastle upon Tyne, Tyne and Wear",United Kingdom,682,26.11513,9
+EGNV,MME,-1.42941,54.509201,Europe,Teesside International Airport,"Darlington, Durham",United Kingdom,83,9.11043,1
+EGNX,EMA,-1.32806,52.8311,Europe,East Midlands Airport,"Nottingham, Leicestershire",United Kingdom,1783,42.22558,22
+EGPF,GLA,-4.43306,55.871899,Europe,Glasgow Airport,Glasgow,United Kingdom,2995,54.72659,22
+EGPH,EDI,-3.372288,55.950145,Europe,Edinburgh Airport,"Ingliston, Edinburgh",United Kingdom,5477,74.00676,42
+EGPK,PIK,-4.577182,55.501499,Europe,Glasgow Prestwick Airport,"Prestwick, South Ayrshire",United Kingdom,131,11.44552,3
+EGSH,NWI,1.28278,52.6758,Europe,Norwich Airport,"Norwich, Norfolk",United Kingdom,204,14.28286,1
+EGSS,STN,0.235,51.884998,Europe,London Stansted Airport,"London, Essex",United Kingdom,8546,92.44458,73
+EHAM,AMS,4.76389,52.308601,Europe,Amsterdam Airport Schiphol,Amsterdam,Netherlands,21344,146.09586,115
+EHEH,EIN,5.37453,51.4501,Europe,Eindhoven Airport,Eindhoven,Netherlands,1273,35.67913,19
+EHGG,GRQ,6.577652,53.119107,Europe,Groningen Airport Eelde,Groningen,Netherlands,92,9.59166,1
+EHRD,RTM,4.43722,51.956902,Europe,Rotterdam The Hague Airport,Rotterdam,Netherlands,524,22.89105,7
+EICK,ORK,-8.49111,51.841301,Europe,Cork International Airport,Cork,Ireland,1370,37.01351,16
+EIDW,DUB,-6.262121,53.428713,Europe,Dublin Airport,Dublin,Ireland,10701,103.44564,73
+EIKN,NOC,-8.817002,53.910439,Europe,Ireland West Airport Knock,Charlestown,Ireland,303,17.4069,5
+EIKY,KIR,-9.52378,52.180901,Europe,Kerry Airport,Farranfore,Ireland,222,14.89966,4
+EINN,SNN,-8.92482,52.702,Europe,Shannon Airport,Shannon,Ireland,528,22.97825,10
+EKAH,AAR,10.618286,56.303331,Europe,Aarhus Airport,Aarhus,Denmark,117,10.81665,1
+EKCH,CPH,12.656,55.617901,Europe,Copenhagen Kastrup Airport,Copenhagen,Denmark,12033,109.69503,69
+EKEB,EBJ,8.5534,55.525902,Europe,Esbjerg Airport,Esbjerg,Denmark,117,10.81665,3
+EKRN,RNN,14.7596,55.063301,Europe,Bornholm Airport,Rønne,Denmark,50,7.07107,1
+EKYT,AAL,9.84993,57.094763,Europe,Aalborg Airport,Aalborg,Denmark,42,6.48074,1
+ELLX,LUX,6.212134,49.626845,Europe,Luxembourg-Findel International Airport,Luxembourg,Luxembourg,2502,50.02,26
+ENBO,BOO,14.3653,67.269203,Europe,Bodø Airport,Bodø,Norway,482,21.9545,2
+ENGM,OSL,11.1004,60.193901,Europe,Oslo Airport,Oslo (Gardermoen),Norway,4752,68.93475,32
+ENVA,TRD,10.924,63.457802,Europe,"Trondheim Airport, Værnes",Trondheim,Norway,1293,35.95831,6
+ENZV,SVG,5.63778,58.876701,Europe,"Stavanger Airport, Sola",Stavanger,Norway,32,5.65685,1
+EPGD,GDN,18.4662,54.377602,Europe,Gdańsk Lech Wałęsa Airport,Gdańsk,Poland,81,9.0,2
+EPKT,KTW,19.080705,50.476015,Europe,Katowice Wojciech Korfanty International Airport,Katowice,Poland,163,12.76715,3
+EPMO,WMI,20.6518,52.451099,Europe,Warsaw Modlin Airport,Nowy Dwór Mazowiecki,Poland,796,28.21347,13
+EPPO,POZ,16.823359,52.421598,Europe,Poznań-Ławica Airport,Poznań,Poland,280,16.7332,6
+EPWA,WAW,20.9671,52.165699,Europe,Warsaw Chopin Airport,Warsaw,Poland,5126,71.59609,46
+EPWR,WRO,16.882096,51.103719,Europe,Copernicus Wrocław Airport,Wrocław,Poland,126,11.22497,3
+ESGG,GOT,12.2798,57.6628,Europe,Göteborg Landvetter Airport,Göteborg,Sweden,3287,57.33236,21
+ESKN,NYO,16.911479,58.789656,Europe,Stockholm Skavsta Airport,Nyköping,Sweden,199,14.10674,5
+ESMS,MMX,13.376327,55.535564,Europe,Malmö Sturup Airport,Malmö,Sweden,1189,34.48188,7
+ESMT,HAD,12.8202,56.691101,Europe,Halmstad Airport,Halmstad,Sweden,101,10.04988,2
+ESPA,LLA,22.122,65.5438,Europe,Luleå Airport,Luleå,Sweden,494,22.22611,1
+ESSA,ARN,17.928829,59.64849,Europe,Stockholm-Arlanda Airport,Stockholm,Sweden,11208,105.86784,59
+ESSB,BMA,17.9417,59.354401,Europe,Stockholm-Bromma Airport,Stockholm,Sweden,1401,37.42993,6
+ESSV,VBY,18.346201,57.6628,Europe,Visby Airport,Visby,Sweden,312,17.66352,2
+ESTA,AGH,12.8471,56.296101,Europe,Ängelholm-Helsingborg Airport,Ängelholm,Sweden,150,12.24745,2
+EVRA,RIX,23.970711,56.920752,Europe,Riga International Airport,Riga,Latvia,3324,57.65414,31
+FAOR,JNB,28.246801,-26.140081,Africa,O.R. Tambo International Airport,Johannesburg,South Africa,124,11.13553,3
+GBYD,BJL,-16.652201,13.338,Africa,Banjul International Airport,Banjul (Yundum),Gambia,129,11.35782,3
+GMTT,TNG,-5.921459,35.731741,Africa,Tangier Ibn Battuta Airport,Tangier,Morocco,210,14.49138,4
+GOBD,DSS,-17.072829,14.670878,Africa,Blaise Diagne International Airport,Dakar,Senegal,510,22.58318,8
+GOGG,ZIG,-16.283298,12.55559,Africa,Ziguinchor Airport,Ziguinchor,Senegal,111,10.53565,1
+GVNP,RAI,-23.484728,14.941126,Africa,Nelson Mandela International Airport,Praia,Cape Verde,52,7.2111,1
+KABE,ABE,-75.442797,40.651773,North America,Lehigh Valley International Airport,Allentown/Bethlehem,United States,441,21.0,5
+KABQ,ABQ,-106.608925,35.039976,North America,Albuquerque International Sunport,Albuquerque,United States,820,28.63564,12
+KALB,ALB,-73.801697,42.748299,North America,Albany International Airport,Albany,United States,1361,36.89173,12
+KATL,ATL,-84.428101,33.6367,North America,Hartsfield Jackson Atlanta International Airport,Atlanta,United States,2752,52.45951,38
+KATW,ATW,-88.519,44.258515,North America,Appleton International Airport,Appleton,United States,544,23.32381,4
+KAUS,AUS,-97.662015,30.197535,North America,Austin Bergstrom International Airport,Austin,United States,5926,76.98052,41
+KBDL,BDL,-72.688016,41.938555,North America,Bradley International Airport,Hartford,United States,77,8.77496,2
+KBED,BED,-71.289001,42.470001,North America,Laurence G Hanscom Field,Bedford,United States,956,30.91925,14
+KBFI,BFI,-122.29995,47.527042,North America,King County International Airport - Boeing Field,Seattle,United States,1234,35.12834,17
+KBLI,BLI,-122.538002,48.792801,North America,Bellingham International Airport,Bellingham,United States,762,27.60435,8
+KBMI,BMI,-88.915901,40.4771,North America,Central Illinois Regional Airport at Bloomington-Normal,Bloomington/Normal,United States,168,12.96148,2
+KBNA,BNA,-86.6782,36.1245,North America,Nashville International Airport,Nashville,United States,2258,47.51842,29
+KBOS,BOS,-71.0079,42.36197,North America,Boston Logan International Airport,Boston,United States,4529,67.29785,41
+KBUF,BUF,-78.732201,42.940498,North America,Buffalo Niagara International Airport,Buffalo,United States,1628,40.34848,17
+KBUR,BUR,-118.35805,34.202834,North America,Hollywood Burbank/Bob Hope Airport,Burbank,United States,4468,66.8431,19
+KBWI,BWI,-76.668297,39.1754,North America,Baltimore/Washington International Thurgood Marshall Airport,Baltimore,United States,8229,90.71384,57
+KCAE,CAE,-81.123022,33.938172,North America,Columbia Metropolitan Airport,Columbia,United States,710,26.64583,7
+KCCR,CCR,-122.056999,37.9897,North America,Buchanan Field,Concord,United States,68,8.24621,2
+KCDC,CDC,-113.098999,37.701,North America,Cedar City Regional Airport,Cedar City,United States,77,8.77496,2
+KCLE,CLE,-81.8498,41.411701,North America,Cleveland Hopkins International Airport,Cleveland,United States,560,23.66432,10
+KCLL,CLL,-96.3638,30.5886,North America,Easterwood Field,College Station,United States,123,11.09054,2
+KCLT,CLT,-80.9431,35.214001,North America,Charlotte Douglas International Airport,Charlotte,United States,8805,93.83496,69
+KCMH,CMH,-82.891899,39.998001,North America,John Glenn Columbus International Airport,Columbus,United States,2596,50.95096,26
+KCOS,COS,-104.700996,38.805801,North America,Colorado Springs Airport,Colorado Springs,United States,957,30.93542,8
+KCRQ,CLD,-117.279999,33.1283,North America,McClellan-Palomar Airport,Carlsbad,United States,495,22.2486,8
+KCVG,CVG,-84.667801,39.048801,North America,Cincinnati Northern Kentucky International Airport,Cincinnati / Covington,United States,137,11.7047,4
+KDAL,DAL,-96.847653,32.844776,North America,Dallas Love Field,Dallas,United States,7280,85.32292,41
+KDCA,DCA,-77.037697,38.8521,North America,Ronald Reagan Washington National Airport,Washington,United States,7957,89.20202,44
+KDEC,DEC,-88.8657,39.834599,North America,Decatur Airport,Decatur,United States,41,6.40312,1
+KDEN,DEN,-104.673792,39.860027,North America,Denver International Airport,Denver,United States,17268,131.40776,70
+KDFW,DFW,-97.038002,32.896801,North America,Dallas Fort Worth International Airport,Dallas-Fort Worth,United States,20625,143.61407,84
+KDTW,DTW,-83.353786,42.21377,North America,Detroit Metropolitan Wayne County Airport,Detroit,United States,63,7.93725,2
+KDUJ,DUJ,-78.898697,41.178299,North America,DuBois Regional Airport,Dubois,United States,88,9.38083,1
+KERI,ERI,-80.173867,42.083127,North America,Erie International Tom Ridge Field,Erie,United States,123,11.09054,2
+KEWR,EWR,-74.170545,40.6894,North America,Newark Liberty International Airport,Newark,United States,11545,107.44766,82
+KFAY,FAY,-78.880302,34.991199,North America,Fayetteville Regional Airport - Grannis Field,Fayetteville,United States,96,9.79796,1
+KFHR,FRD,-123.024645,48.523654,North America,Friday Harbor Airport,Friday Harbor,United States,227,15.06652,3
+KFLG,FLG,-111.669826,35.139757,North America,Flagstaff Pulliam Airport,Flagstaff,United States,172,13.11488,3
+KFLL,FLL,-80.152702,26.072599,North America,Fort Lauderdale Hollywood International Airport,Fort Lauderdale,United States,3408,58.37808,36
+KFTW,FTW,-97.360818,32.819919,North America,Fort Worth Meacham International Airport,Fort Worth,United States,230,15.16575,4
+KFWA,FWA,-85.194465,40.978896,North America,Fort Wayne International Airport,Fort Wayne,United States,220,14.8324,3
+KGRB,GRB,-88.130805,44.483459,North America,Austin Straubel International Airport,Green Bay,United States,446,21.11871,2
+KGRK,GRK,-97.828903,31.0672,North America,Killeen Regional Airport / Robert Gray Army Airfield,Fort Cavazos,United States,107,10.34408,1
+KGRR,GRR,-85.522797,42.880798,North America,Gerald R. Ford International Airport,Grand Rapids,United States,1690,41.10961,15
+KGSO,GSO,-79.937262,36.09937,North America,Piedmont Triad International Airport,Greensboro,United States,125,11.18034,3
+KGSP,GSP,-82.218903,34.895699,North America,Greenville-Spartanburg International Airport,Greenville/Greer/Spartanburg,United States,292,17.08801,6
+KHGR,HGR,-77.728014,39.708771,North America,Hagerstown Regional Richard A Henson Field,Hagerstown,United States,46,6.78233,1
+KHHR,HHR,-118.334999,33.922798,North America,Jack Northrop Field Hawthorne Municipal Airport,Hawthorne,United States,8385,91.56965,60
+KHOU,HOU,-95.276812,29.645336,North America,William P. Hobby Airport,Houston,United States,5613,74.91996,38
+KHPN,HPN,-73.707603,41.067001,North America,Westchester County Airport,White Plains,United States,1438,37.92097,20
+KHSV,HSV,-86.774378,34.636244,North America,Huntsville International Airport,Huntsville,United States,376,19.39072,5
+KHVN,HVN,-72.887694,41.262869,North America,Tweed New Haven Airport,New Haven,United States,189,13.74773,2
+KHXD,HHH,-80.697502,32.2244,North America,Hilton Head Airport,Hilton Head Island,United States,131,11.44552,2
+KIAD,IAD,-77.455803,38.9445,North America,Washington Dulles International Airport,Dulles,United States,9070,95.23655,73
+KIAH,IAH,-95.3414,29.9844,North America,George Bush Intercontinental Airport,Houston,United States,3837,61.94352,40
+KIND,IND,-86.294403,39.7173,North America,Indianapolis International Airport,Indianapolis,United States,5841,76.42644,48
+KIPL,IPL,-115.574026,32.83539,North America,Imperial County Airport,Imperial,United States,46,6.78233,1
+KISP,ISP,-73.101703,40.796324,North America,Long Island MacArthur Airport,Islip,United States,421,20.51828,5
+KIWA,AZA,-111.654999,33.3078,North America,Mesa Gateway Airport,Mesa,United States,464,21.54066,9
+KJFK,JFK,-73.779317,40.639447,North America,John F. Kennedy International Airport,New York,United States,18438,135.7866,96
+KLAS,LAS,-115.151817,36.083361,North America,Harry Reid International Airport,Las Vegas,United States,21331,146.05136,73
+KLAX,LAX,-118.407997,33.942501,North America,Los Angeles International Airport,Los Angeles,United States,24256,155.74338,91
+KLEB,LEB,-72.304199,43.626099,North America,Lebanon Municipal Airport,Lebanon,United States,140,11.83216,3
+KLGA,LGA,-73.872597,40.777199,North America,LaGuardia Airport,New York,United States,12303,110.91889,48
+KLGB,LGB,-118.149891,33.816523,North America,Long Beach International Airport,Long Beach,United States,2350,48.4768,18
+KLNS,LNS,-76.296097,40.1217,North America,Lancaster Airport,Lancaster,United States,85,9.21954,1
+KLUK,LUK,-84.418945,39.102357,North America,Cincinnati Municipal Airport Lunken Field,Cincinnati,United States,248,15.74802,5
+KMCE,MCE,-120.514,37.284698,North America,Merced Regional Macready Field,Merced,United States,35,5.91608,1
+KMCI,MCI,-94.713893,39.301699,North America,Kansas City International Airport,Kansas City,United States,5096,71.38627,35
+KMCO,MCO,-81.308998,28.429399,North America,Orlando International Airport,Orlando,United States,2571,50.70503,30
+KMDT,MDT,-76.762333,40.192838,North America,Harrisburg International Airport,Harrisburg,United States,786,28.03569,5
+KMDW,MDW,-87.752403,41.785999,North America,Chicago Midway International Airport,Chicago,United States,8150,90.27735,48
+KMGM,MGM,-86.393997,32.300598,North America,Montgomery Regional (Dannelly Field) Airport,Montgomery,United States,146,12.08305,2
+KMKE,MKE,-87.896599,42.947201,North America,General Mitchell International Airport,Milwaukee,United States,1671,40.87787,21
+KMRY,MRY,-121.844183,36.586777,North America,Monterey Regional Airport,Monterey,United States,127,11.26943,2
+KMSN,MSN,-89.337502,43.1399,North America,Dane County Regional Truax Field,Madison,United States,1473,38.37968,13
+KMSP,MSP,-93.221741,44.880081,North America,Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field,Minneapolis,United States,13827,117.58826,64
+KNYL,YUM,-114.609375,32.650938,North America,Yuma International Airport / Marine Corps Air Station Yuma,Yuma,United States,69,8.30662,1
+KOAK,OAK,-122.221184,37.720085,North America,Oakland San Francisco Bay Airport,Oakland,United States,7246,85.12344,42
+KOKC,OKC,-97.598248,35.393388,North America,OKC Will Rogers World Airport,Oklahoma City,United States,34,5.83095,1
+KOMA,OMA,-95.894096,41.3032,North America,Eppley Airfield,Omaha,United States,2644,51.41984,22
+KONT,ONT,-117.600998,34.056,North America,Ontario International Airport,Ontario,United States,1460,38.20995,16
+KOPF,OPF,-80.278397,25.907,North America,Miami-Opa Locka Executive Airport,Miami,United States,3262,57.11392,34
+KORD,ORD,-87.9048,41.9786,North America,Chicago O'Hare International Airport,Chicago,United States,30034,173.3032,105
+KORS,ESD,-122.910004,48.708199,North America,Orcas Island Airport,Eastsound,United States,111,10.53565,2
+KPAE,PAE,-122.281998,47.9063,North America,Seattle Paine Field International Airport,Everett,United States,1670,40.86563,13
+KPDK,PDK,-84.30213,33.87633,North America,DeKalb Peachtree Airport,Atlanta,United States,32,5.65685,1
+KPDX,PDX,-122.598,45.588699,North America,Portland International Airport,Portland,United States,8093,89.9611,39
+KPHL,PHL,-75.241096,39.871899,North America,Philadelphia International Airport,Philadelphia,United States,11041,105.07616,81
+KPHX,PHX,-112.005905,33.435302,North America,Phoenix Sky Harbor International Airport,Phoenix,United States,18718,136.81374,66
+KPIA,PIA,-89.692631,40.663841,North America,General Wayne A. Downing Peoria International Airport,Peoria,United States,206,14.3527,2
+KPIT,PIT,-80.232903,40.491501,North America,Pittsburgh International Airport,Pittsburgh,United States,166,12.8841,3
+KPRC,PRC,-112.419883,34.653502,North America,Prescott Regional Airport - Ernest A. Love Field,Prescott,United States,112,10.58301,3
+KPSP,PSP,-116.507004,33.8297,North America,Palm Springs International Airport,Palm Springs,United States,2959,54.39669,23
+KPUB,PUB,-104.497002,38.289101,North America,Pueblo Memorial Airport,Pueblo,United States,67,8.18535,1
+KPVD,PVD,-71.425668,41.725038,North America,Rhode Island T. F. Green International Airport,Providence/Warwick,United States,197,14.03567,5
+KPVU,PVU,-111.722445,40.218894,North America,Provo Municipal Airport,Provo,United States,111,10.53565,2
+KRDD,RDD,-122.292999,40.508999,North America,Redding Municipal Airport,Redding,United States,38,6.16441,1
+KRDU,RDU,-78.7873,35.878659,North America,Raleigh-Durham International Airport,Raleigh/Durham,United States,6060,77.846,38
+KRNO,RNO,-119.767998,39.4991,North America,Reno Tahoe International Airport,Reno,United States,2688,51.84593,17
+KROA,ROA,-79.975403,37.3255,North America,Roanoke–Blacksburg Regional Airport,Roanoke,United States,454,21.30728,5
+KROC,ROC,-77.672401,43.1189,North America,Frederick Douglass Greater Rochester International Airport,Rochester,United States,218,14.76482,5
+KSAF,SAF,-106.088997,35.6171,North America,Santa Fe Municipal Airport,Santa Fe,United States,137,11.7047,2
+KSAN,SAN,-117.190002,32.733601,North America,San Diego International Airport,San Diego,United States,12078,109.89995,47
+KSAT,SAT,-98.469803,29.533701,North America,San Antonio International Airport,San Antonio,United States,4383,66.20423,31
+KSAV,SAV,-81.19998,32.126591,North America,Savannah Hilton Head International Airport,Savannah,United States,575,23.97916,8
+KSBA,SBA,-119.839996,34.426201,North America,Santa Barbara Municipal Airport,Santa Barbara,United States,769,27.73085,11
+KSCK,SCK,-121.238079,37.893279,North America,Stockton Metropolitan Airport,Stockton,United States,95,9.74679,1
+KSDF,SDF,-85.735076,38.1706,North America,Louisville Muhammad Ali International Airport,Louisville,United States,1869,43.23193,25
+KSEA,SEA,-122.310276,47.447943,North America,Seattle–Tacoma International Airport,Seattle,United States,18480,135.94116,63
+KSFB,SFB,-81.234626,28.774277,North America,Orlando Sanford International Airport,Orlando,United States,213,14.59452,5
+KSFO,SFO,-122.374821,37.619806,North America,San Francisco International Airport,San Francisco,United States,23138,152.1118,81
+KSJC,SJC,-121.929188,37.362452,North America,Mineta San Jose International Airport,San Jose,United States,9405,96.97938,38
+KSJT,SJT,-100.496002,31.3577,North America,San Angelo Regional Mathis Field,San Angelo,United States,322,17.94436,3
+KSLC,SLC,-111.979866,40.78886,North America,Salt Lake City International Airport,Salt Lake City,United States,1520,38.98718,19
+KSMF,SMF,-121.591003,38.6954,North America,Sacramento International Airport,Sacramento,United States,6191,78.68291,27
+KSNA,SNA,-117.869281,33.675063,North America,John Wayne Orange County International Airport,Santa Ana,United States,6551,80.93825,30
+KSTL,STL,-90.370003,38.748697,North America,St. Louis Lambert International Airport,St Louis,United States,6996,83.64209,42
+KSTS,STS,-122.813003,38.508999,North America,Charles M. Schulz Sonoma County Airport,Santa Rosa,United States,469,21.65641,8
+KSWF,SWF,-74.108901,41.50421,North America,New York Stewart International Airport,Newburgh,United States,222,14.89966,4
+KSYR,SYR,-76.1063,43.111198,North America,Syracuse Hancock International Airport,Syracuse,United States,88,9.38083,2
+KTEB,TEB,-74.060799,40.850101,North America,Teterboro Airport,Teterboro,United States,3183,56.41808,41
+KTPA,TPA,-82.533203,27.9755,North America,Tampa International Airport,Tampa,United States,4033,63.50591,37
+KTTN,TTN,-74.813499,40.276699,North America,Trenton Mercer Airport,Ewing Township,United States,190,13.78405,4
+KTUS,TUS,-110.938053,32.115004,North America,Tucson International Airport,Tucson,United States,2650,51.47815,18
+KXNA,XNA,-94.306801,36.281898,North America,Northwest Arkansas National Airport,Fayetteville/Springdale/Rogers,United States,1421,37.69615,13
+LBWN,VAR,27.8251,43.232101,Europe,Varna Airport,Varna,Bulgaria,36,6.0,1
+LDSP,SPU,16.298,43.538898,Europe,Split Saint Jerome Airport,Split,Croatia,32,5.65685,1
+LDZA,ZAG,16.0688,45.742901,Europe,Zagreb Franjo Tuđman International Airport,Velika Gorica,Croatia,1434,37.86819,17
+LEAL,ALC,-0.558156,38.2822,Europe,Alicante-Elche Miguel Hernández Airport,Alicante,Spain,3579,59.82474,39
+LEBB,BIO,-2.91061,43.301102,Europe,Bilbao Airport,Bilbao,Spain,30,5.47723,1
+LEBL,BCN,2.07846,41.2971,Europe,Josep Tarradellas Barcelona-El Prat Airport,Barcelona,Spain,16451,128.26145,80
+LEJR,XRY,-6.06011,36.744598,Europe,Jerez Airport,Jerez de la Frontera,Spain,405,20.12461,4
+LEMD,MAD,-3.572249,40.493407,Europe,Adolfo Suárez Madrid–Barajas Airport,Madrid,Spain,16190,127.23993,79
+LEMG,AGP,-4.500208,36.678234,Europe,Málaga-Costa del Sol Airport,Málaga,Spain,5970,77.26578,54
+LEZG,ZAZ,-1.04155,41.666199,Europe,Zaragoza Airport,Zaragoza,Spain,117,10.81665,3
+LEZL,SVQ,-5.89311,37.417999,Europe,Seville Airport,Seville,Spain,1736,41.66533,19
+LFBD,BOD,-0.715356,44.82865,Europe,Bordeaux–Mérignac Airport,Bordeaux,France,3104,55.71355,27
+LFBH,LRH,-1.19528,46.179199,Europe,La Rochelle Île de Ré Airport,La Rochelle,France,87,9.32738,2
+LFBO,TLS,1.36382,43.629101,Europe,Toulouse-Blagnac Airport,Toulouse/Blagnac,France,4464,66.81317,25
+LFKF,FSC,9.097092,41.50185,Europe,Figari Sud-Corse Airport,Figari,France,246,15.68439,4
+LFKJ,AJA,8.80292,41.923599,Europe,Ajaccio Napoléon Bonaparte airport,Ajaccio,France,662,25.72936,8
+LFLB,CMF,5.88023,45.6381,Europe,Chambéry Aix les Bains airport,Chambéry,France,51,7.14143,1
+LFLL,LYS,5.090139,45.725996,Europe,Lyon Saint-Exupéry Airport,"Colombier-Saugnieu, Rhône",France,3614,60.11655,29
+LFLS,GNB,5.32937,45.3629,Europe,Grenoble Alpes Isère Airport,Grenoble,France,111,10.53565,1
+LFMK,CCF,2.30632,43.216,Europe,Carcassonne Salvaza Airport,Carcassonne,France,116,10.77033,2
+LFML,MRS,5.2125,43.438088,Europe,Marseille Provence Airport,"Marignane, Bouches-du-Rhône",France,2511,50.10988,21
+LFMP,PGF,2.87067,42.740398,Europe,Perpignan-Rivesaltes (Llabanère) Airport,Perpignan/Rivesaltes,France,41,6.40312,1
+LFMT,MPL,3.96301,43.576199,Europe,Montpellier-Méditerranée Airport,Montpellier/Méditerranée,France,106,10.29563,2
+LFMU,BZR,3.3539,43.323502,Europe,Béziers Vias airport,Béziers,France,31,5.56776,1
+LFOB,BVA,2.11278,49.454399,Europe,Beauvais-Tillé airport,Beauvais,France,546,23.36664,11
+LFPG,CDG,2.554117,49.00896,Europe,Charles de Gaulle International Airport,"Paris (Roissy-en-France, Val-d'Oise)",France,22274,149.24477,109
+LFPO,ORY,2.358963,48.729499,Europe,Paris-Orly Airport,"Paris (Orly, Val-de-Marne)",France,7372,85.86035,38
+LFRN,RNS,-1.73479,48.0695,Europe,Rennes-Saint-Jacques Airport,"Saint-Jacques-de-la-Lande, Ille-et-Vilaine",France,150,12.24745,3
+LFRS,NTE,-1.61073,47.153198,Europe,Nantes Atlantique Airport,Nantes,France,733,27.07397,10
+LFST,SXB,7.62823,48.5383,Europe,Strasbourg Airport,Strasbourg,France,150,12.24745,2
+LGAV,ATH,23.9445,37.936401,Europe,Athens Eleftherios Venizelos International Airport,Spata-Artemida,Greece,2854,53.42284,34
+LGIR,HER,25.1803,35.339699,Europe,Heraklion International Nikos Kazantzakis Airport,Heraklion,Greece,1156,34.0,17
+LGKO,KGS,27.09115,36.794523,Asia,"Kos International Airport ""Ippokratis""",Kos Island,Greece,147,12.12436,3
+LGRP,RHO,28.086201,36.405399,Asia,"Rhodes International Airport ""Diagoras""",Rhodes,Greece,428,20.68816,7
+LGSR,JTR,25.478638,36.400045,Europe,Santorini International Airport,Santorini Island,Greece,282,16.79286,3
+LHBP,BUD,19.262393,47.43018,Europe,Budapest Liszt Ferenc International Airport,Budapest,Hungary,6024,77.61443,57
+LIBD,BRI,16.760599,41.138901,Europe,Bari Karol Wojtyła International Airport,Bari,Italy,1792,42.33202,19
+LIBR,BDS,17.947001,40.6576,Europe,Brindisi Airport,Brindisi,Italy,404,20.09975,5
+LICA,SUF,16.246007,38.906214,Europe,Lamezia Terme Sant'Eufemia International Airport,Lamezia Terme (CZ),Italy,118,10.86278,3
+LICJ,PMO,13.091,38.175999,Europe,Falcone–Borsellino Airport,Palermo,Italy,747,27.3313,5
+LIEA,AHO,8.29077,40.632099,Europe,Alghero-Fertilia Airport,Alghero,Italy,402,20.04994,3
+LIEE,CAG,9.05428,39.251499,Europe,Cagliari Elmas Airport,Cagliari,Italy,728,26.98148,6
+LIEO,OLB,9.518457,40.898953,Europe,Olbia Costa Smeralda Airport,Olbia (SS),Italy,516,22.71563,8
+LIMC,MXP,8.72811,45.6306,Europe,Milan Malpensa International Airport,Ferno (VA),Italy,6227,78.91134,49
+LIME,BGY,9.708851,45.669362,Europe,Il Caravaggio International Airport,Orio al Serio (BG),Italy,3322,57.63679,41
+LIMF,TRN,7.64963,45.200802,Europe,Turin Airport,Caselle Torinese (TO),Italy,753,27.44085,10
+LIMJ,GOA,8.840732,44.412039,Europe,Genoa Cristoforo Colombo Airport,Genova (GE),Italy,528,22.97825,5
+LIML,LIN,9.27674,45.445099,Europe,Milano Linate Airport,Segrate (MI),Italy,5468,73.94593,26
+LIPO,VBS,10.3306,45.428902,Europe,Brescia Gabriele d'Annunzio Airport,Montichiari (BS),Italy,57,7.54983,1
+LIPQ,TRS,13.466672,45.827862,Europe,Trieste Airport,Ronchi dei Legionari/Trieste,Italy,389,19.72308,4
+LIPY,AOI,13.3623,43.616299,Europe,Marche Airport,Falconara Marittima (AN),Italy,46,6.78233,1
+LIPZ,VCE,12.3519,45.505299,Europe,Venice Marco Polo Airport,Venezia (VE),Italy,1850,43.01163,20
+LIRA,CIA,12.595331,41.798769,Europe,Ciampino–G. B. Pastine International Airport,Rome,Italy,1347,36.7015,20
+LIRF,FCO,12.251998,41.804532,Europe,Rome–Fiumicino Leonardo da Vinci International Airport,Rome,Italy,15257,123.51923,81
+LIRP,PSA,10.3927,43.683899,Europe,Pisa International Airport,Pisa (PI),Italy,121,11.0,3
+LIRQ,FLR,11.202822,43.808558,Europe,"Florence Airport, Peretola",Firenze (FI),Italy,330,18.1659,3
+LIRZ,PEG,12.5132,43.095901,Europe,Perugia San Francesco d'Assisi – Umbria International Airport,Perugia (PG),Italy,52,7.2111,1
+LJLJ,LJU,14.4576,46.223701,Europe,Ljubljana Jože Pučnik Airport,Zgornji Brnik,Slovenia,380,19.49359,7
+LKPR,PRG,14.259911,50.100874,Europe,Václav Havel Airport Prague,Prague,Czech Republic,1766,42.0238,27
+LOWG,GRZ,15.4396,46.9911,Europe,Graz Airport,Feldkirchen bei Graz,Austria,546,23.36664,5
+LOWI,INN,11.343889,47.260278,Europe,Innsbruck Airport,Innsbruck,Austria,118,10.86278,2
+LOWS,SZG,13.0043,47.793301,Europe,Salzburg Airport,Salzburg,Austria,459,21.42429,8
+LOWW,VIE,16.5697,48.110298,Europe,Vienna International Airport,Vienna,Austria,12236,110.61645,69
+LPFR,FAO,-7.970939,37.015909,Europe,Faro - Gago Coutinho International Airport,Faro,Portugal,4224,64.99231,42
+LPMA,FNC,-16.774613,32.697812,Europe,Cristiano Ronaldo International Airport,Funchal,Portugal,429,20.71232,5
+LPPS,PXO,-16.35,33.073399,Europe,Porto Santo Airport,Vila Baleira,Portugal,30,5.47723,1
+LPPT,LIS,-9.13592,38.7813,Europe,Lisbon Humberto Delgado Airport,Lisbon,Portugal,7982,89.34204,57
+LROP,OTP,26.103285,44.571792,Europe,Bucharest Henri Coandă International Airport,Otopeni,Romania,4648,68.17624,41
+LSGG,GVA,6.10895,46.238098,Europe,Geneva International Airport,Geneva,Switzerland,8178,90.4323,53
+LSZH,ZRH,8.548056,47.458056,Europe,Zürich Airport,Zurich,Switzerland,12231,110.59385,72
+LSZR,ACH,9.56077,47.485001,Europe,Sankt Gallen Altenrhein Airport,St. Gallen,Switzerland,77,8.77496,1
+LTAC,ESB,32.995098,40.128101,Asia,Esenboğa International Airport,Ankara,Turkey,730,27.01851,4
+LTFE,BJV,27.66401,37.249314,Asia,Milas Bodrum International Airport,Bodrum,Turkey,184,13.56466,2
+LTFJ,SAW,29.3092,40.898602,Asia,Istanbul Sabiha Gökçen International Airport,"Pendik, Istanbul",Turkey,4929,70.20684,40
+LYBE,BEG,20.309099,44.818401,Europe,Belgrade Nikola Tesla Airport,Belgrade,Serbia,935,30.57777,12
+LZIB,BTS,17.2127,48.1702,Europe,M. R. Štefánik Airport,Bratislava,Slovakia,384,19.59592,8
+MMML,MXL,-115.242805,32.630629,North America,General Rodolfo Sánchez Taboada International Airport,Mexicali,Mexico,51,7.14143,1
+MMMX,MEX,-99.07033,19.435822,North America,Mexico City Benito Juárez International Airport,Mexico City,Mexico,5763,75.91443,31
+MMTJ,TIJ,-116.969976,32.541043,North America,General Abelardo L. Rodriguez International Airport,Tijuana,Mexico,1002,31.65438,1
+NTAA,PPT,-149.606936,-17.553472,Oceania,Fa'a'ā International Airport,Papeete,French Polynesia,207,14.38749,4
+NZAA,AKL,174.786331,-37.01199,Oceania,Auckland International Airport,Auckland,New Zealand,5216,72.22188,22
+NZAP,TUO,176.084,-38.7397,Oceania,Taupo Airport,Taupo,New Zealand,75,8.66025,1
+NZCH,CHC,172.532065,-43.489029,Oceania,Christchurch International Airport,Christchurch,New Zealand,2981,54.59853,9
+NZHN,HLZ,175.331952,-37.866961,Oceania,Hamilton International Airport,Hamilton,New Zealand,148,12.16553,1
+NZNV,IVC,168.313004,-46.412399,Oceania,Invercargill Airport,Invercargill,New Zealand,288,16.97056,1
+NZRO,ROT,176.317001,-38.1092,Oceania,Rotorua Regional Airport,Rotorua,New Zealand,271,16.46208,2
+NZTG,TRG,176.195999,-37.671902,Oceania,Tauranga Airport,Tauranga,New Zealand,343,18.52026,2
+NZWR,WRE,174.363713,-35.769253,Oceania,Whangarei Airport,Whangarei,New Zealand,182,13.49074,1
+OBBI,BAH,50.63764,26.267295,Asia,Bahrain International Airport,Manama,Bahrain,2543,50.42817,20
+OEDF,DMM,49.798209,26.4691,Asia,King Fahd International Airport,Ad Dammam,Saudi Arabia,332,18.22087,4
+OERK,RUH,46.698799,24.9576,Asia,King Khalid International Airport,Riyadh,Saudi Arabia,1884,43.40507,14
+OIKQ,GSM,55.902353,26.754639,Asia,Qeshm International Airport,Qeshm(Dayrestan),Iran,30,5.47723,1
+OLBA,BEY,35.487443,33.819833,Asia,Beirut Rafic Hariri International Airport,Beirut,Lebanon,717,26.77686,10
+OMAA,AUH,54.649237,24.440966,Asia,Zayed International Airport,Abu Dhabi,United Arab Emirates,158,12.56981,3
+OMDB,DXB,55.370992,25.24979,Asia,Dubai International Airport,Dubai,United Arab Emirates,9949,99.74467,74
+OMDW,DWC,55.16235,24.896171,Asia,Al Maktoum International Airport,Dubai(Jebel Ali),United Arab Emirates,592,24.33105,10
+OMFJ,FJR,56.328061,25.108411,Asia,Fujairah International Airport,Fujairah,United Arab Emirates,38,6.16441,1
+OMSJ,SHJ,55.5172,25.3286,Asia,Sharjah International Airport,Sharjah,United Arab Emirates,1269,35.62303,13
+OPKC,KHI,67.160797,24.9065,Asia,Jinnah International Airport,Karachi,Pakistan,62,7.87401,1
+OPMT,MUX,71.419098,30.203199,Asia,Multan International Airport,Multan,Pakistan,207,14.38749,4
+OTHH,DOH,51.608056,25.273056,Asia,Hamad International Airport,Doha,Qatar,5684,75.39231,61
+PAEN,ENA,-151.245174,60.570946,North America,Kenai Municipal Airport,Kenai,United States,720,26.83282,1
+PAHO,HOM,-151.479235,59.644456,North America,Homer Airport,Homer,United States,70,8.3666,1
+PANC,ANC,-149.992561,61.179004,North America,Ted Stevens Anchorage International Airport,Anchorage,United States,4290,65.49809,20
+RCKU,CYI,120.390544,23.462577,Asia,Chiayi Airport,Shuishang,Taiwan,42,6.48074,1
+RCNN,TNN,120.206001,22.950399,Asia,Tainan International Airport / Tainan Air Base,Tainan (Rende),Taiwan,311,17.63519,1
+RCQC,MZG,119.627998,23.568701,Asia,Penghu Magong Airport,Huxi,Taiwan,1487,38.56164,3
+RCSS,TSA,121.552822,25.067244,Asia,Taipei Songshan International Airport,Taipei (Songshan),Taiwan,1491,38.61347,4
+RCTP,TPE,121.233002,25.0777,Asia,Taiwan Taoyuan International Airport,Taoyuan,Taiwan,6734,82.06095,35
+RJAA,NRT,140.388714,35.76858,Asia,Narita International Airport,Narita,Japan,346,18.60108,6
+RJAH,IBR,140.414434,36.181456,Asia,Ibaraki Airport,Omitama,Japan,160,12.64911,3
+RJBB,KIX,135.244003,34.427299,Asia,Kansai International Airport,Osaka,Japan,5648,75.15318,23
+RJBE,UKB,135.223999,34.632801,Asia,Kobe Airport,Kobe,Japan,288,16.97056,2
+RJFF,FUK,130.451004,33.585899,Asia,Fukuoka Airport,Fukuoka,Japan,3388,58.20653,12
+RJOA,HIJ,132.919006,34.4361,Asia,Hiroshima Airport,Hiroshima,Japan,497,22.2935,3
+RJOM,MYJ,132.700114,33.826893,Asia,Matsuyama Airport,Matsuyama,Japan,244,15.6205,2
+RJOO,ITM,135.440829,34.780853,Asia,Osaka Itami International Airport,Osaka,Japan,327,18.08314,4
+RJOS,TKS,134.607816,34.132559,Asia,Tokushima Awaodori Airport / JMSDF Tokushima Air Base,Tokushima,Japan,71,8.42615,1
+RJOT,TAK,134.015454,34.214963,Asia,Takamatsu Airport,Takamatsu,Japan,472,21.72556,4
+RJTT,HND,139.786958,35.549678,Asia,Tokyo Haneda International Airport,Tokyo,Japan,4370,66.10598,25
+RKPK,PUS,128.938004,35.179501,Asia,Gimhae International Airport,Busan,South Korea,69,8.30662,1
+RKSI,ICN,126.450996,37.469101,Asia,Incheon International Airport,Seoul,South Korea,9882,99.40825,48
+RKSS,GMP,126.791,37.5583,Asia,Seoul Gimpo International Airport,Seoul,South Korea,1097,33.12099,7
+RKTU,CJJ,127.500289,36.71556,Asia,Cheongju International Airport,Cheongju,South Korea,31,5.56776,1
+RPLC,CRK,120.559998,15.186,Asia,Clark International Airport / Clark Air Base,Mabalacat,Philippines,501,22.38303,5
+RPLL,MNL,121.019997,14.5086,Asia,Ninoy Aquino International Airport,Manila (Pasay),Philippines,4490,67.00746,27
+SAAV,SFN,-60.8117,-31.7117,South America,Sauce Viejo Airport,Santa Fe,Argentina,30,5.47723,1
+SABE,AEP,-58.415536,-34.559419,South America,Aeroparque Jorge Newbery,Buenos Aires,Argentina,30,5.47723,1
+SAEZ,EZE,-58.5358,-34.8222,South America,Ezeiza International Airport - Ministro Pistarini,Buenos Aires (Ezeiza),Argentina,1702,41.2553,16
+SBBR,BSB,-47.920834,-15.869167,South America,Presidente Juscelino Kubitschek International Airport,Brasília,Brazil,2853,53.41348,7
+SBDN,PPB,-51.424599,-22.1751,South America,Presidente Prudente Airport,Presidente Prudente,Brazil,90,9.48683,2
+SBGL,GIG,-43.250557,-22.809999,South America,Rio de Janeiro Galeão – Tom Jobim International Airport,Rio De Janeiro,Brazil,670,25.88436,6
+SBGR,GRU,-46.469954,-23.431274,South America,São Paulo/Guarulhos–Governor André Franco Montoro International Airport,São Paulo,Brazil,4404,66.36264,29
+SBKP,VCP,-47.134502,-23.007404,South America,Viracopos International Airport,Campinas,Brazil,759,27.54995,10
+SBRJ,SDU,-43.16282,-22.910397,South America,Santos Dumont Airport,Rio de Janeiro,Brazil,3255,57.05261,6
+SBSJ,SJK,-45.8615,-23.2292,South America,Professor Urbano Ernesto Stumpf Airport,São José Dos Campos,Brazil,80,8.94427,1
+SBSP,CGH,-46.654601,-23.627657,South America,Congonhas–Deputado Freitas Nobre Airport,São Paulo,Brazil,3928,62.67376,6
+SBVT,VIX,-40.285,-20.258,South America,Eurico de Aguiar Salles International Airport,Vitória,Brazil,1071,32.72614,6
+SLCB,CBB,-66.177102,-17.421105,South America,Jorge Wilsterman International Airport,Cochabamba,Bolivia,703,26.51415,2
+SLLP,LPB,-68.189416,-16.510272,South America,El Alto International Airport,La Paz / El Alto,Bolivia,572,23.91652,2
+SLVR,VVI,-63.135399,-17.6448,South America,Viru Viru International Airport,Santa Cruz,Bolivia,750,27.38613,5
+SUMU,MVD,-56.026497,-34.835647,South America,Carrasco General Cesáreo L. Berisso International Airport,Ciudad de la Costa,Uruguay,248,15.74802,2
+TBPB,BGI,-59.491034,13.074667,North America,Grantley Adams International Airport,Bridgetown,Barbados,466,21.58703,6
+TLPC,SLU,-60.992901,14.0202,North America,George F. L. Charles Airport,Castries,Saint Lucia,45,6.7082,1
+TVSA,SVD,-61.148801,13.159725,North America,Argyle International Airport,Kingstown,Saint Vincent and the Grenadines,67,8.18535,1
+TVSM,MQS,-61.180199,12.8879,North America,Mustique Airport,Lovell,Saint Vincent and the Grenadines,110,10.48809,1
+TXKF,BDA,-64.67824,32.363802,North America,L.F. Wade International Airport,Hamilton,Bermuda,432,20.78461,7
+UAAA,ALA,77.042828,43.354267,Asia,Almaty International Airport,Almaty,Kazakhstan,882,29.69848,9
+UAII,CIT,69.47564,42.365021,Asia,Shymkent International Airport,Shymkent,Kazakhstan,177,13.30413,1
+UIII,IKT,104.395563,52.266707,Asia,Irkutsk International Airport,Irkutsk,Russia,419,20.46949,3
+ULLI,LED,30.262501,59.800301,Europe,Pulkovo Airport,St. Petersburg,Russia,4173,64.59876,27
+UNEE,KEJ,86.107201,55.2701,Asia,Alexei Leonov Kemerovo International Airport,Kemerovo,Russia,113,10.63015,3
+USSS,SVX,60.8027,56.743099,Asia,Koltsovo Airport,Yekaterinburg,Russia,257,16.03122,4
+UUBW,ZIA,38.150002,55.553299,Europe,Zhukovsky International Airport,Moscow,Russia,95,9.74679,2
+UUDD,DME,37.9063,55.408798,Europe,Domodedovo International Airport,Moscow,Russia,2714,52.09607,23
+UUEE,SVO,37.386677,55.977486,Europe,Sheremetyevo International Airport,Moscow,Russia,9862,99.3076,58
+UUWW,VKO,37.261501,55.591499,Europe,Vnukovo International Airport,Moscow,Russia,2088,45.69464,19
+UWGG,GOJ,43.785152,56.227351,Europe,Nizhny Novgorod / Strigino International Airport,Nizhny Novgorod,Russia,50,7.07107,1
+UWUU,UFA,55.874401,54.557499,Europe,Ufa International Airport,Ufa,Russia,394,19.84943,4
+VABB,BOM,72.867897,19.088699,Asia,Chhatrapati Shivaji Maharaj International Airport,Mumbai,India,8147,90.26073,21
+VAPO,PNQ,73.919701,18.5821,Asia,Pune International Airport,Pune,India,1414,37.60319,3
+VEBS,BBI,85.814747,20.251021,Asia,Biju Patnaik International Airport,Bhubaneswar,India,345,18.57418,3
+VEGK,GOP,83.449699,26.7397,Asia,Gorakhpur Airport,Gorakhpur,India,277,16.64332,3
+VHHH,HKG,113.914862,22.31184,Asia,Hong Kong International Airport,Hong Kong,Hong Kong,5284,72.69113,39
+VIDP,DEL,77.09519,28.55563,Asia,Indira Gandhi International Airport,New Delhi,India,11954,109.33435,34
+VMMC,MFM,113.592003,22.149599,Asia,Macau International Airport,Nossa Senhora do Carmo,Macau,761,27.58623,7
+VNBW,BWA,83.410381,27.504636,Asia,Gautam Buddha International Airport,Siddharthanagar (Bhairahawa),Nepal,66,8.12404,1
+VNKT,KTM,85.3591,27.6966,Asia,Tribhuvan International Airport,Kathmandu,Nepal,539,23.21637,6
+VOBL,BLR,77.706299,13.1979,Asia,Kempegowda International Airport Bengaluru,Bengaluru,India,6799,82.45605,18
+VOMM,MAA,80.169296,12.990005,Asia,Chennai International Airport,Chennai,India,4340,65.87868,13
+VOTP,TIR,79.539869,13.631988,Asia,Tirupati International Airport,Tirupati,India,131,11.44552,2
+VTBD,DMK,100.607002,13.9126,Asia,Don Mueang International Airport,Bangkok,Thailand,1424,37.73592,11
+VTBS,BKK,100.747002,13.6811,Asia,Suvarnabhumi Airport,Bangkok,Thailand,5711,75.57116,37
+WBKK,BKI,116.049324,5.932743,Asia,Kota Kinabalu International Airport,Kota Kinabalu,Malaysia,2386,48.8467,7
+WBKL,LBU,115.248333,5.301667,Asia,Labuan Airport,Labuan,Malaysia,324,18.0,1
+WBSB,BWN,114.928001,4.9442,Asia,Brunei International Airport,Bandar Seri Begawan,Brunei,577,24.02082,6
+WICC,BDO,107.575996,-6.90063,Asia,Husein Sastranegara International Airport,Bandung,Indonesia,315,17.74824,3
+WIDD,BTH,104.119003,1.12103,Asia,Hang Nadim International Airport,Batam,Indonesia,516,22.71563,8
+WIHH,HLP,106.890318,-6.266989,Asia,Halim Perdanakusuma International Airport,Jakarta,Indonesia,47,6.85565,1
+WIII,CGK,106.655998,-6.12557,Asia,Soekarno-Hatta International Airport,Jakarta,Indonesia,44,6.63325,1
+WMKJ,JHB,103.669998,1.64131,Asia,Senai International Airport,Johor Bahru,Malaysia,489,22.11334,2
+WMKK,KUL,101.709999,2.74558,Asia,Kuala Lumpur International Airport,Sepang,Malaysia,8560,92.52027,37
+WMKL,LGK,99.728699,6.32973,Asia,Langkawi International Airport,Langkawi,Malaysia,55,7.4162,1
+WMKP,PEN,100.276185,5.296303,Asia,Penang International Airport,Penang,Malaysia,243,15.58846,2
+WMSA,SZB,101.549004,3.13058,Asia,Sultan Abdul Aziz Shah International Airport,Subang,Malaysia,322,17.94436,2
+YBBN,BNE,153.117004,-27.384199,Oceania,Brisbane International Airport,Brisbane,Australia,8822,93.9255,21
+YBCG,OOL,153.506641,-28.165962,Oceania,Gold Coast Airport,Gold Coast,Australia,2918,54.01852,9
+YBTH,BHS,149.651161,-33.406817,Oceania,Bathurst Airport,Bathurst,Australia,81,9.0,1
+YBTL,TSV,146.766512,-19.252904,Oceania,Townsville Airport / RAAF Base Townsville,Townsville,Australia,609,24.67793,2
+YMAV,AVV,144.467196,-38.040269,Oceania,Melbourne Avalon International Airport,Geelong/Melbourne,Australia,525,22.91288,4
+YMAY,ABX,146.959148,-36.066758,Oceania,Albury Airport,East Albury,Australia,656,25.6125,4
+YMEN,MEB,144.901993,-37.7281,Oceania,Melbourne Essendon Airport,Essendon Fields,Australia,458,21.40093,4
+YMMB,MBW,145.099799,-37.977765,Oceania,Melbourne Moorabbin Airport,Melbourne,Australia,212,14.56022,1
+YMML,MEL,144.837898,-37.670732,Oceania,Melbourne Airport,Melbourne,Australia,12341,111.09005,23
+YNBR,NAA,149.826996,-30.319201,Oceania,Narrabri Airport,Narrabri,Australia,66,8.12404,2
+YPAD,ADL,138.533393,-34.947512,Oceania,Adelaide International Airport,Adelaide,Australia,118,10.86278,2
+YPMQ,PQQ,152.863007,-31.435801,Oceania,Port Macquarie Airport,Port Macquarie,Australia,175,13.22876,2
+YPPH,PER,115.967003,-31.9403,Oceania,Perth International Airport,Perth,Australia,3258,57.07889,13
+YSCB,CBR,149.195007,-35.3069,Oceania,Canberra Airport,Canberra,Australia,3248,56.99123,7
+YSSY,SYD,151.177002,-33.946098,Oceania,Sydney Kingsford Smith International Airport,Sydney (Mascot),Australia,16622,128.92634,36
+YSTW,TMW,150.845484,-31.077898,Oceania,Tamworth Airport,Tamworth,Australia,476,21.81742,3
+YSWG,WGA,147.46832,-35.163484,Oceania,Wagga Wagga Airport,Forest Hill,Australia,413,20.3224,4
+YWLM,NTL,151.835025,-32.796114,Oceania,Newcastle Airport,Williamtown,Australia,1183,34.39477,6
+ZGSZ,SZX,113.803262,22.639474,Asia,Shenzhen Bao'an International Airport,Shenzhen,China,832,28.84441,7

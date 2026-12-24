@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "titleText": "Airport traffic, April 2019",
+  "alpha": 0.94,
+  "weighted": true,
+  "outline": "#FFFFFF",
+  "edgeAlpha": 0.24,
+  "stroke": 0.26,
+  "positive": "#284E77",
+  "negative": "#DA4648",
+  "direction": "alternating",
+  "width": 0.6,
+  "exportMode": "vector",
+  "views": [
+    "axial"
+  ],
+  "field": "group",
+  "palette": "Tableau",
+  "size": 2.78,
+  "sizeBy": "size",
+  "minRatio": 0.15,
+  "curvature": 0.23,
+  "curveScale": "distance",
+  "signed": false,
+  "labelField": "label",
+  "pins": [
+    "KLAX",
+    "EGLL",
+    "VHHH",
+    "YSSY",
+    "SBGR"
+  ],
+  "labels": "selected",
+  "labelSize": 1.74,
+  "repel": false
+}
