@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "alpha": 0.9,
+  "weighted": true,
+  "outline": "#284B68",
+  "edgeAlpha": 0.075,
+  "stroke": 0.08,
+  "positive": "#394F65",
+  "negative": "#6082A8",
+  "direction": "alternating",
+  "curveScale": "fixed",
+  "width": 0.2,
+  "exportMode": "hybrid",
+  "rasterParts": "edges",
+  "dpi": 600,
+  "views": [
+    "axial"
+  ],
+  "field": "strength",
+  "palette": "Glacier",
+  "size": 1.95,
+  "nodeMin": 0.19,
+  "sizeBy": "@degree",
+  "curvature": 0.25,
+  "minRatio": 0.4,
+  "signed": true,
+  "keep": 1,
+  "titleText": "Global temperature synchrony, 1991 to 2020",
+  "nameAxial": "Monthly anomalies",
+  "showViews": false,
+  "figWidth": 240,
+  "figHeight": 146
+}
