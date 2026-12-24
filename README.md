@@ -1,21 +1,38 @@
 # ezNetPlot
 
-Visualise a spatial network in an offline browser or from R. Supply node coordinates and, optionally, an undirected edge list or adjacency matrix. ezNetPlot keeps nodes at their supplied positions and projects them into one or more synchronised views.
+**A lightweight, offline viewer for 2D and 3D spatial networks.** The entire viewer fits in one **317 KiB HTML file**, including the brain demo and the code for exporting an R script. Open it in a browser, drop in your data and work locally. No installation, server or R session is required.
 
-[Download the project](https://github.com/LairaiChen/ezNetPlot/archive/refs/heads/main.zip) · [Demo guide](demo/README.md) · [R functions](R/ezNetPlot.R) · [Citation](CITATION.cff)
+**Automatic scaling preserves the shape of your network.** Each view centres and fits the projected nodes and curved links as you rotate or resize the window. Both axes use the same scale within a view. Your coordinates stay fixed, even when points overlap.
+
+[**Standalone viewer**](website/index.html) · [Download all demos and R code](https://github.com/LairaiChen/ezNetPlot/archive/refs/heads/main.zip) · [Demo guide](demo/README.md) · [Citation](CITATION.cff)
+
+Choose **Download raw file** on the [viewer page](website/index.html), or right-click the [HTML file](https://raw.githubusercontent.com/LairaiChen/ezNetPlot/main/website/index.html) and choose **Save Link As**. Open `index.html` locally.
+
+**Try the built-in demo.** Drag any view to rotate all three, click a node to label it, then set **Edges → Retain strongest** to **40%**. The brain example goes from 3,755 to 1,502 links while all 320 regions stay in place.
 
 [![Three views of a simulated brain network with distributions of degree and the signs of within-group and between-group links.](demo/brain/brain.png)](demo/brain/brain.pdf)
 
 **Figure 1. Simulated brain connectivity.** The three projections show the same 320 atlas regions and 3,755 simulated links. Colour identifies the group, larger circles indicate more neighbours and opacity decreases with depth. The lower panels summarise the simulation. No participant measurements are included. [PDF](demo/brain/brain.pdf) · [Network settings](demo/brain/publication.json)
 
-## Start in a browser
+## Explore and export in the browser
 
-1. Download and extract the project. Open [website/index.html](website/index.html) from the extracted folder in a browser. The file works offline and opens with the brain demo.
-2. To switch examples, drag both CSV files from [climate](demo/climate/) or [flights](demo/flights/) onto the page. Check the column assignments and choose **Plot network**.
-3. Choose **Load settings** and select `publication.json` from the same folder. Rotate a 3D view, filter links, change colour and size mappings or select node labels.
-4. Choose **Export** to save PDF, SVG, PNG, interactive HTML, settings or a runnable R script. The HTML and script include the loaded data. Check them before sharing.
+| Task | What the viewer does |
+| --- | --- |
+| Import a network | Drop a node table alone or add an edge list or symmetric matrix. Check the suggested column matches before plotting. CSV, TSV, plain text and BrainNet `.node` and `.edge` files are supported. |
+| Compare projections | Use a flat XY view or display axial, sagittal and coronal projections together. Rotation, styling and label selections stay linked across views. |
+| See depth and overlap | Fade distant nodes and edges independently. The 3D default is **80% depth fade**. You can also fade by edge length or mean incident edge length. Label repulsion moves text while leaving the nodes in place. |
+| Explore network structure | Colour by category or a continuous measure. Scale node diameter by a numeric column, degree, strength, betweenness or eigenvector centrality. These metrics use the full input graph, so filtering links preserves the comparison. |
+| Inspect dense networks | Rank edges by absolute weight, distinguish positive and negative links, and adjust width, curvature and opacity. During rotation, dense views temporarily draw a subset of links. Releasing the pointer restores every retained link. |
+| Prepare a figure | Edit titles, arrange panels and choose dimensions in millimetres and font sizes in points. Export vector PDF or SVG, or rasterise just the dense edge layer while keeping nodes and text editable. PNG is also available. |
+| Reproduce a view | Save settings as JSON, share an interactive HTML snapshot or download a runnable R script with your data and settings. The standalone [R functions](R/ezNetPlot.R) also work without the viewer. |
 
-The browser needs neither R nor a server. To start with your own data, use a node CSV with `index`, `label`, `X`, `Y` and optionally `Z`. An edge list uses `source`, `target` and optionally `weight`. Each pair appears once. A symmetric matrix can be used instead. Zero means no connection.
+### Use your own data
+
+Choose **Import data**. A typical node table has `index`, `label`, `X`, `Y` and optionally `Z`. Additional columns can supply colours, sizes and labels. An undirected edge list has `source`, `target` and optionally `weight`. Use each pair once. In an adjacency matrix, zero means no connection.
+
+To try another dataset, drag both CSV files from [climate](demo/climate/) or [flights](demo/flights/) onto the page. Check the column assignments and choose **Plot network**. Select **Load settings** and open `publication.json` from the same folder.
+
+Imported files are processed in your browser. **Interactive HTML and exported R scripts embed the data.** Check these files before sharing. Settings JSON includes display options and selected node IDs.
 
 ## Start in R
 
