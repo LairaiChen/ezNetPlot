@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "alpha": 0.93,
+  "weighted": true,
+  "outline": "#FFFFFF",
+  "edgeAlpha": 0.13,
+  "stroke": 0.26,
+  "positive": "#365D78",
+  "negative": "#DA4648",
+  "direction": "alternating",
+  "width": 0.33,
+  "exportMode": "vector",
+  "views": [
+    "sagittal",
+    "axial",
+    "coronal"
+  ],
+  "field": "module",
+  "palette": "Tableau",
+  "size": 2.1,
+  "sizeBy": "@fixed",
+  "curvature": 0.12,
+  "signed": true,
+  "minRatio": 0.25,
+  "alphaBy": "@depth",
+  "edgeAlphaBy": "@depth",
+  "nodeFade": 0.8,
+  "edgeFade": 0.8,
+  "titleText": "Brain network (simulated edges)"
+}

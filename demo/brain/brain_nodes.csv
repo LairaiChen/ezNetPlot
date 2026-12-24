@@ -1,0 +1,321 @@
+index,label,X,Y,Z,module,division,hemisphere,atlas,atlas_label,degree,strength
+1,L Vis 01,-34,-41,-21,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_1,18,5.408732
+2,L Vis 02,-29,-34,-17,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_2,14,4.894641
+3,L Vis 03,-35,-65,-16,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_3,17,6.324648
+4,L Vis 04,-24,-54,-8,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_4,29,8.695756
+5,L Vis 05,-22,-73,-9,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_5,22,10.158772
+6,L Vis 06,-21,-85,-15,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_6,20,6.395419
+7,L Vis 07,-16,-38,-11,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_7,20,7.17443
+8,L Vis 08,-42,-84,-10,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_8,14,4.572655
+9,L Vis 09,-12,-62,-5,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_9,21,7.198232
+10,L Vis 10,-7,-76,-6,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_10,31,8.805839
+11,L Vis 11,-23,-97,-12,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_11,16,6.471477
+12,L Vis 12,-14,-52,-1,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_12,24,7.33891
+13,L Vis 13,-46,-74,6,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_13,14,4.33615
+14,L Vis 14,-6,-94,-4,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_14,26,7.369782
+15,L Vis 15,-26,-95,5,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_15,21,6.209338
+16,L Vis 16,-6,-77,8,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_16,20,8.237141
+17,L Vis 17,-18,-65,7,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_17,31,11.633564
+18,L Vis 18,-40,-84,14,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_18,25,6.77146
+19,L Vis 19,-13,-95,19,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_19,15,5.140758
+20,L Vis 20,-3,-86,23,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_20,24,8.113492
+21,L Vis 21,-11,-73,23,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_21,30,7.987132
+22,L Vis 22,-28,-83,23,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_22,22,6.519199
+23,L Vis 23,-14,-86,37,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_23,27,7.107676
+24,L Vis 24,-23,-79,40,Visual,Cortical,L,Schaefer 2018,7Networks_LH_Vis_24,18,5.971497
+25,L SomMot 01,-49,-11,1,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_1,14,4.611726
+26,L SomMot 02,-54,-23,8,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_2,21,6.47787
+27,L SomMot 03,-38,-13,15,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_3,17,5.408303
+28,L SomMot 04,-35,-26,16,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_4,23,6.505144
+29,L SomMot 05,-51,-13,14,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_5,18,6.986334
+30,L SomMot 06,-56,-38,17,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_6,13,4.459538
+31,L SomMot 07,-44,-30,18,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_7,21,6.34533
+32,L SomMot 08,-61,-4,13,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_8,17,5.388139
+33,L SomMot 09,-59,-19,20,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_9,17,6.428284
+34,L SomMot 10,-58,-7,29,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_10,22,8.081101
+35,L SomMot 11,-59,-21,35,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_11,21,6.320543
+36,L SomMot 12,-51,-8,42,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_12,17,5.81563
+37,L SomMot 13,-50,-17,44,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_13,19,5.94568
+38,L SomMot 14,-8,-11,45,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_14,19,5.218908
+39,L SomMot 15,-42,-13,49,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_15,24,6.638862
+40,L SomMot 16,-49,-28,57,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_16,20,6.056639
+41,L SomMot 17,-43,-21,54,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_17,16,5.416055
+42,L SomMot 18,-5,-24,52,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_18,22,6.122991
+43,L SomMot 19,-36,-20,64,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_19,16,5.125769
+44,L SomMot 20,-4,-7,60,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_20,21,6.669348
+45,L SomMot 21,-31,-47,63,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_21,19,5.525061
+46,L SomMot 22,-31,-29,62,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_22,26,8.294679
+47,L SomMot 23,-27,-38,68,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_23,32,8.605688
+48,L SomMot 24,-21,-12,68,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_24,17,5.613537
+49,L SomMot 25,-8,-42,67,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_25,17,5.465604
+50,L SomMot 26,-4,-25,67,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_26,32,10.363396
+51,L SomMot 27,-17,-48,71,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_27,13,4.656866
+52,L SomMot 28,-19,-31,69,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_28,17,6.506282
+53,L SomMot 29,-17,-25,70,Somatomotor,Cortical,L,Schaefer 2018,7Networks_LH_SomMot_29,21,7.122509
+54,L DorsAttn Post 01,-48,-50,-19,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_1,35,9.789581
+55,L DorsAttn Post 02,-45,-68,-8,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_2,22,6.48705
+56,L DorsAttn Post 03,-55,-63,2,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_3,27,7.320602
+57,L DorsAttn Post 04,-48,-66,15,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_4,16,5.11423
+58,L DorsAttn Post 05,-26,-68,39,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_5,23,7.364475
+59,L DorsAttn Post 06,-55,-31,44,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_6,39,9.683184
+60,L DorsAttn Post 07,-30,-58,48,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_7,22,7.008107
+61,L DorsAttn Post 08,-42,-34,47,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_8,24,7.972192
+62,L DorsAttn Post 09,-33,-48,47,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_9,24,7.353393
+63,L DorsAttn Post 10,-17,-72,54,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_10,25,7.910424
+64,L DorsAttn Post 11,-29,-60,61,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_11,27,9.074728
+65,L DorsAttn Post 12,-13,-59,64,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_Post_12,34,13.689672
+66,L DorsAttn FEF 01,-27,5,56,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_FEF_1,27,9.954372
+67,L DorsAttn FEF 02,-32,-5,52,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_FEF_2,24,8.302311
+68,L DorsAttn FEF 03,-22,5,64,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_FEF_3,26,7.331437
+69,L DorsAttn PrCv 01,-49,2,38,Dorsal attention,Cortical,L,Schaefer 2018,7Networks_LH_DorsAttn_PrCv_1,28,7.426945
+70,L SalVentAttn ParOper 01,-58,-44,27,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_ParOper_1,28,7.347441
+71,L SalVentAttn ParOper 02,-60,-30,24,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_ParOper_2,32,8.432343
+72,L SalVentAttn ParOper 03,-61,-38,39,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_ParOper_3,24,7.589507
+73,L SalVentAttn TempOcc 01,-54,-53,13,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_TempOcc_1,24,6.421063
+74,L SalVentAttn FrOperIns 01,-39,-3,-4,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_FrOperIns_1,28,8.209089
+75,L SalVentAttn FrOperIns 02,-33,24,-1,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_FrOperIns_2,14,4.851114
+76,L SalVentAttn FrOperIns 03,-33,19,8,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_FrOperIns_3,24,8.522951
+77,L SalVentAttn FrOperIns 04,-38,1,11,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_FrOperIns_4,32,8.589283
+78,L SalVentAttn FrOperIns 05,-44,11,2,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_FrOperIns_5,19,6.856202
+79,L SalVentAttn FrOperIns 06,-52,1,6,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_FrOperIns_6,39,9.526528
+80,L SalVentAttn FrOperIns 07,-51,7,20,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_FrOperIns_7,28,7.614515
+81,L SalVentAttn PFCl 01,-27,46,29,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_PFCl_1,17,4.874373
+82,L SalVentAttn Med 01,-6,9,41,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_Med_1,26,7.365578
+83,L SalVentAttn Med 02,-12,-33,44,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_Med_2,31,9.69782
+84,L SalVentAttn Med 03,-6,-50,56,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_Med_3,38,9.353224
+85,L SalVentAttn Med 04,-11,-3,71,Salience / ventral attention,Cortical,L,Schaefer 2018,7Networks_LH_SalVentAttn_Med_4,39,12.697452
+86,L Limbic OFC 01,-24,22,-20,Limbic,Cortical,L,Schaefer 2018,7Networks_LH_Limbic_OFC_1,15,5.144996
+87,L Limbic OFC 02,-8,23,-20,Limbic,Cortical,L,Schaefer 2018,7Networks_LH_Limbic_OFC_2,10,4.352904
+88,L Limbic OFC 03,-11,48,-21,Limbic,Cortical,L,Schaefer 2018,7Networks_LH_Limbic_OFC_3,11,3.718676
+89,L Limbic TempPole 01,-29,-4,-40,Limbic,Cortical,L,Schaefer 2018,7Networks_LH_Limbic_TempPole_1,10,4.597315
+90,L Limbic TempPole 02,-52,-17,-34,Limbic,Cortical,L,Schaefer 2018,7Networks_LH_Limbic_TempPole_2,10,3.850313
+91,L Limbic TempPole 03,-39,-20,-28,Limbic,Cortical,L,Schaefer 2018,7Networks_LH_Limbic_TempPole_3,10,3.976332
+92,L Limbic TempPole 04,-27,10,-34,Limbic,Cortical,L,Schaefer 2018,7Networks_LH_Limbic_TempPole_4,17,6.421334
+93,L Limbic TempPole 05,-43,12,-35,Limbic,Cortical,L,Schaefer 2018,7Networks_LH_Limbic_TempPole_5,14,5.496367
+94,L Limbic TempPole 06,-21,-18,-27,Limbic,Cortical,L,Schaefer 2018,7Networks_LH_Limbic_TempPole_6,9,4.03725
+95,L Limbic TempPole 07,-42,7,-19,Limbic,Cortical,L,Schaefer 2018,7Networks_LH_Limbic_TempPole_7,10,4.118415
+96,L Cont Par 01,-54,-50,45,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_Par_1,16,5.439731
+97,L Cont Par 02,-33,-66,48,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_Par_2,16,5.132892
+98,L Cont Par 03,-42,-52,48,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_Par_3,17,5.289659
+99,L Cont Par 04,-45,-41,46,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_Par_4,11,3.775134
+100,L Cont Temp 01,-60,-52,-9,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_Temp_1,21,6.821387
+101,L Cont OFC 01,-32,41,-13,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_OFC_1,13,4.1298
+102,L Cont PFCl 01,-42,49,-6,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_PFCl_1,10,3.428003
+103,L Cont PFCl 02,-29,57,7,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_PFCl_2,10,4.126743
+104,L Cont PFCl 03,-41,41,14,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_PFCl_3,11,4.111523
+105,L Cont PFCl 04,-45,21,25,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_PFCl_4,10,3.459619
+106,L Cont PFCl 05,-38,33,36,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_PFCl_5,9,3.446831
+107,L Cont PFCl 06,-42,12,34,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_PFCl_6,20,5.37926
+108,L Cont pCun 01,-9,-76,44,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_pCun_1,14,4.908366
+109,L Cont pCun 02,-5,-65,52,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_pCun_2,10,3.749449
+110,L Cont Cing 01,-5,-28,28,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_Cing_1,9,3.440766
+111,L Cont Cing 02,-3,6,29,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_Cing_2,14,5.752211
+112,L Cont PFCmp 01,-4,27,47,Control,Cortical,L,Schaefer 2018,7Networks_LH_Cont_PFCmp_1,16,6.268747
+113,L Default Temp 01,-58,-8,-21,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Temp_1,38,9.382254
+114,L Default Temp 02,-61,-35,-17,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Temp_2,32,9.523799
+115,L Default Temp 03,-52,8,-12,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Temp_3,40,10.188823
+116,L Default Temp 04,-57,-9,-6,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Temp_4,33,9.64651
+117,L Default Temp 05,-52,-21,-8,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Temp_5,25,7.793967
+118,L Default Temp 06,-61,-35,-3,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Temp_6,45,11.489421
+119,L Default Temp 07,-60,-28,2,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Temp_7,45,12.343202
+120,L Default Temp 08,-56,-44,9,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Temp_8,41,10.360993
+121,L Default Par 01,-45,-61,24,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Par_1,32,8.543669
+122,L Default Par 02,-38,-81,33,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Par_2,43,11.184474
+123,L Default Par 03,-57,-54,28,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Par_3,42,11.023055
+124,L Default Par 04,-46,-66,41,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_Par_4,15,5.279196
+125,L Default PFC 01,-35,20,-13,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_1,35,9.048048
+126,L Default PFC 02,-6,36,-10,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_2,52,15.796119
+127,L Default PFC 03,-46,31,-10,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_3,39,9.408009
+128,L Default PFC 04,-19,63,-8,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_4,53,13.209033
+129,L Default PFC 05,-6,60,-1,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_5,45,12.179024
+130,L Default PFC 06,-48,28,1,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_6,28,9.52462
+131,L Default PFC 07,-6,44,7,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_7,33,11.661778
+132,L Default PFC 08,-54,19,12,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_8,47,11.160496
+133,L Default PFC 09,-18,63,19,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_9,36,10.609374
+134,L Default PFC 10,-6,30,25,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_10,42,10.909592
+135,L Default PFC 11,-4,50,31,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_11,35,9.824679
+136,L Default PFC 12,-14,46,45,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_12,38,10.258398
+137,L Default PFC 13,-23,31,43,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_13,33,9.558634
+138,L Default PFC 14,-39,19,50,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_14,23,6.723507
+139,L Default PFC 15,-42,7,49,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_15,40,9.845226
+140,L Default PFC 16,-25,19,53,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_16,52,14.978957
+141,L Default PFC 17,-12,24,61,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_17,33,8.512247
+142,L Default PFC 18,-6,10,64,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_PFC_18,42,10.535932
+143,L Default pCunPCC 01,-11,-51,6,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_pCunPCC_1,49,11.829504
+144,L Default pCunPCC 02,-5,-52,16,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_pCunPCC_2,47,16.150676
+145,L Default pCunPCC 03,-13,-61,19,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_pCunPCC_3,33,12.050926
+146,L Default pCunPCC 04,-5,-56,28,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_pCunPCC_4,45,13.933919
+147,L Default pCunPCC 05,-11,-69,31,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_pCunPCC_5,34,12.415761
+148,L Default pCunPCC 06,-5,-38,35,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_pCunPCC_6,29,9.947118
+149,L Default pCunPCC 07,-3,-17,37,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_pCunPCC_7,31,8.209263
+150,L Default pCunPCC 08,-6,-55,41,Default mode,Cortical,L,Schaefer 2018,7Networks_LH_Default_pCunPCC_8,40,13.989222
+151,R Vis 01,35,-44,-20,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_1,18,5.406444
+152,R Vis 02,28,-28,-20,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_2,24,6.275083
+153,R Vis 03,26,-54,-9,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_3,14,5.053308
+154,R Vis 04,28,-75,-13,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_4,23,8.490189
+155,R Vis 05,18,-36,-12,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_5,10,3.950198
+156,R Vis 06,47,-76,-11,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_6,21,6.852149
+157,R Vis 07,9,-72,-5,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_7,33,10.867633
+158,R Vis 08,13,-58,-3,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_8,17,5.182628
+159,R Vis 09,7,-88,-9,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_9,25,7.417331
+160,R Vis 10,24,-95,-10,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_10,14,4.937375
+161,R Vis 11,17,-45,-1,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_11,20,6.548694
+162,R Vis 12,49,-64,4,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_12,23,6.416443
+163,R Vis 13,10,-95,2,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_13,26,8.429892
+164,R Vis 14,35,-89,1,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_14,20,6.664415
+165,R Vis 15,9,-74,9,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_15,28,9.181684
+166,R Vis 16,22,-60,7,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_16,27,8.769261
+167,R Vis 17,18,-97,14,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_17,21,7.447345
+168,R Vis 18,43,-79,10,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_18,19,5.938019
+169,R Vis 19,9,-88,24,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_19,26,9.431664
+170,R Vis 20,13,-73,26,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_20,14,4.990358
+171,R Vis 21,27,-86,23,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_21,27,8.052371
+172,R Vis 22,35,-77,25,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_22,18,5.744728
+173,R Vis 23,20,-84,41,Visual,Cortical,R,Schaefer 2018,7Networks_RH_Vis_23,12,4.620728
+174,R SomMot 01,53,-10,3,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_1,16,5.794416
+175,R SomMot 02,63,-19,0,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_2,25,6.797638
+176,R SomMot 03,35,-21,14,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_3,13,4.87388
+177,R SomMot 04,40,-10,15,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_4,19,6.294146
+178,R SomMot 05,61,-24,11,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_5,16,5.708875
+179,R SomMot 06,60,-37,12,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_6,18,5.152009
+180,R SomMot 07,42,-28,18,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_7,8,3.686008
+181,R SomMot 08,59,0,11,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_8,22,6.290496
+182,R SomMot 09,54,-14,16,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_9,12,5.633785
+183,R SomMot 10,61,-4,26,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_10,20,6.141773
+184,R SomMot 11,58,-14,35,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_11,16,5.585574
+185,R SomMot 12,52,-8,37,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_12,11,4.46218
+186,R SomMot 13,52,-13,50,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_13,12,4.301517
+187,R SomMot 14,46,-10,48,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_14,17,5.164539
+188,R SomMot 15,50,-24,54,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_15,15,5.258205
+189,R SomMot 16,7,-11,50,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_16,12,4.217731
+190,R SomMot 17,39,-25,57,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_17,20,6.05101
+191,R SomMot 18,33,-41,64,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_18,18,5.680793
+192,R SomMot 19,33,-34,62,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_19,20,7.01325
+193,R SomMot 20,37,-20,64,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_20,25,6.621595
+194,R SomMot 21,9,-40,65,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_21,28,7.643443
+195,R SomMot 22,5,-23,65,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_22,26,8.127836
+196,R SomMot 23,24,-28,66,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_23,16,6.403976
+197,R SomMot 24,23,-35,70,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_24,16,5.86015
+198,R SomMot 25,22,-24,68,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_25,17,6.99736
+199,R SomMot 26,18,-10,71,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_26,21,6.78429
+200,R SomMot 27,12,-37,77,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_27,19,6.179064
+201,R SomMot 28,13,-29,73,Somatomotor,Cortical,R,Schaefer 2018,7Networks_RH_SomMot_28,25,9.181827
+202,R DorsAttn Post 01,50,-53,-16,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_1,27,8.342605
+203,R DorsAttn Post 02,60,-53,-4,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_2,19,6.158921
+204,R DorsAttn Post 03,54,-56,14,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_3,25,7.006251
+205,R DorsAttn Post 04,35,-70,45,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_4,30,8.440541
+206,R DorsAttn Post 05,52,-34,52,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_5,34,9.72743
+207,R DorsAttn Post 06,54,-24,43,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_6,29,8.088454
+208,R DorsAttn Post 07,27,-67,42,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_7,30,10.045114
+209,R DorsAttn Post 08,40,-41,45,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_8,21,8.183847
+210,R DorsAttn Post 09,39,-32,46,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_9,23,7.59285
+211,R DorsAttn Post 10,16,-72,54,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_10,24,7.620229
+212,R DorsAttn Post 11,34,-50,52,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_11,24,9.211274
+213,R DorsAttn Post 12,26,-59,61,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_12,32,12.126631
+214,R DorsAttn Post 13,8,-56,61,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_13,32,10.791394
+215,R DorsAttn Post 14,21,-48,71,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_Post_14,29,8.157797
+216,R DorsAttn FEF 01,35,-4,52,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_FEF_1,31,10.598222
+217,R DorsAttn FEF 02,25,8,58,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_FEF_2,36,9.287774
+218,R DorsAttn FEF 03,26,-9,62,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_FEF_3,26,8.405652
+219,R DorsAttn PrCv 01,49,8,25,Dorsal attention,Cortical,R,Schaefer 2018,7Networks_RH_DorsAttn_PrCv_1,13,4.487523
+220,R SalVentAttn TempOccPar 01,57,-45,9,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_TempOccPar_1,28,7.574811
+221,R SalVentAttn TempOccPar 02,64,-33,23,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_TempOccPar_2,36,10.411055
+222,R SalVentAttn TempOccPar 03,53,-29,26,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_TempOccPar_3,27,8.437737
+223,R SalVentAttn TempOccPar 04,62,-20,24,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_TempOccPar_4,20,6.828422
+224,R SalVentAttn TempOccPar 05,63,-26,39,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_TempOccPar_5,37,11.943928
+225,R SalVentAttn PrC 01,51,4,40,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_PrC_1,27,6.649659
+226,R SalVentAttn FrOperIns 01,40,5,-11,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_FrOperIns_1,29,7.443916
+227,R SalVentAttn FrOperIns 02,40,-11,-2,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_FrOperIns_2,27,7.14916
+228,R SalVentAttn FrOperIns 03,38,21,4,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_FrOperIns_3,25,6.795751
+229,R SalVentAttn FrOperIns 04,39,4,7,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_FrOperIns_4,19,7.119956
+230,R SalVentAttn FrOperIns 05,50,5,4,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_FrOperIns_5,20,8.682997
+231,R SalVentAttn FrOperIns 06,53,13,14,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_FrOperIns_6,21,6.843503
+232,R SalVentAttn Med 01,7,9,41,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_Med_1,36,8.906525
+233,R SalVentAttn Med 02,7,-16,40,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_Med_2,32,9.874696
+234,R SalVentAttn Med 03,11,-37,45,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_Med_3,22,6.333015
+235,R SalVentAttn Med 04,11,-35,53,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_Med_4,24,6.826989
+236,R SalVentAttn Med 05,6,0,64,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_Med_5,33,12.472235
+237,R SalVentAttn Med 06,16,6,69,Salience / ventral attention,Cortical,R,Schaefer 2018,7Networks_RH_SalVentAttn_Med_6,37,9.873278
+238,R Limbic OFC 01,13,27,-21,Limbic,Cortical,R,Schaefer 2018,7Networks_RH_Limbic_OFC_1,15,6.111244
+239,R Limbic OFC 02,26,21,-20,Limbic,Cortical,R,Schaefer 2018,7Networks_RH_Limbic_OFC_2,15,6.0192
+240,R Limbic OFC 03,4,25,-22,Limbic,Cortical,R,Schaefer 2018,7Networks_RH_Limbic_OFC_3,17,5.449212
+241,R Limbic OFC 04,10,52,-21,Limbic,Cortical,R,Schaefer 2018,7Networks_RH_Limbic_OFC_4,14,4.592591
+242,R Limbic TempPole 01,35,-1,-44,Limbic,Cortical,R,Schaefer 2018,7Networks_RH_Limbic_TempPole_1,10,3.724385
+243,R Limbic TempPole 02,29,12,-34,Limbic,Cortical,R,Schaefer 2018,7Networks_RH_Limbic_TempPole_2,13,5.3469
+244,R Limbic TempPole 03,26,-9,-33,Limbic,Cortical,R,Schaefer 2018,7Networks_RH_Limbic_TempPole_3,10,3.794164
+245,R Limbic TempPole 04,52,-14,-34,Limbic,Cortical,R,Schaefer 2018,7Networks_RH_Limbic_TempPole_4,8,3.299079
+246,R Limbic TempPole 05,42,-20,-28,Limbic,Cortical,R,Schaefer 2018,7Networks_RH_Limbic_TempPole_5,12,4.097045
+247,R Limbic TempPole 06,46,10,-16,Limbic,Cortical,R,Schaefer 2018,7Networks_RH_Limbic_TempPole_6,16,5.773194
+248,R Cont Par 01,62,-38,38,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_Par_1,10,3.530512
+249,R Cont Par 02,53,-42,48,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_Par_2,11,4.161183
+250,R Cont Par 03,41,-54,48,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_Par_3,13,5.153368
+251,R Cont Temp 01,62,-34,-17,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_Temp_1,13,3.476287
+252,R Cont PFCv 01,34,21,-9,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCv_1,14,4.042588
+253,R Cont PFCl 01,30,42,-14,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_1,14,5.250333
+254,R Cont PFCl 02,22,63,-7,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_2,11,4.178814
+255,R Cont PFCl 03,42,51,-7,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_3,11,3.809733
+256,R Cont PFCl 04,30,57,7,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_4,18,6.203114
+257,R Cont PFCl 05,44,44,11,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_5,20,6.67333
+258,R Cont PFCl 06,48,31,21,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_6,20,7.555832
+259,R Cont PFCl 07,35,45,27,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_7,16,4.930839
+260,R Cont PFCl 08,26,51,28,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_8,28,11.584184
+261,R Cont PFCl 09,41,15,30,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_9,16,4.88579
+262,R Cont PFCl 10,39,33,38,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_10,13,5.306458
+263,R Cont PFCl 11,43,15,47,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_11,9,3.229924
+264,R Cont PFCl 12,31,17,53,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCl_12,9,3.712801
+265,R Cont pCun 01,14,-70,37,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_pCun_1,13,4.467855
+266,R Cont pCun 02,5,-66,47,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_pCun_2,9,3.273344
+267,R Cont Cing 01,6,-26,29,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_Cing_1,8,3.328816
+268,R Cont Cing 02,5,1,30,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_Cing_2,19,6.461132
+269,R Cont PFCmp 01,7,30,28,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCmp_1,34,13.049478
+270,R Cont PFCmp 02,5,19,54,Control,Cortical,R,Schaefer 2018,7Networks_RH_Cont_PFCmp_2,14,4.980344
+271,R Default Par 01,55,-43,26,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_Par_1,37,14.688998
+272,R Default Par 02,53,-52,24,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_Par_2,23,6.870633
+273,R Default Par 03,47,-69,26,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_Par_3,29,7.865242
+274,R Default Par 04,47,-65,42,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_Par_4,25,7.290918
+275,R Default Par 05,55,-52,41,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_Par_5,41,9.846793
+276,R Default Temp 01,47,13,-32,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_Temp_1,39,10.640819
+277,R Default Temp 02,60,-7,-21,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_Temp_2,43,10.270852
+278,R Default Temp 03,54,-1,-13,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_Temp_3,36,11.365566
+279,R Default Temp 04,50,-19,-9,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_Temp_4,34,9.510994
+280,R Default Temp 05,63,-28,-5,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_Temp_5,44,11.482898
+281,R Default Temp 06,51,-32,1,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_Temp_6,26,7.390767
+282,R Default PFCv 01,42,28,-15,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCv_1,51,13.013576
+283,R Default PFCv 02,49,32,-4,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCv_2,41,11.484794
+284,R Default PFCv 03,54,24,7,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCv_3,35,9.635901
+285,R Default PFCdPFCm 01,5,39,-11,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCdPFCm_1,35,9.336268
+286,R Default PFCdPFCm 02,7,64,-7,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCdPFCm_2,29,9.342327
+287,R Default PFCdPFCm 03,8,43,5,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCdPFCm_3,43,12.127089
+288,R Default PFCdPFCm 04,18,65,16,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCdPFCm_4,31,8.785835
+289,R Default PFCdPFCm 05,6,55,17,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCdPFCm_5,27,9.133819
+290,R Default PFCdPFCm 06,6,25,18,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCdPFCm_6,43,13.360577
+291,R Default PFCdPFCm 07,16,49,41,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCdPFCm_7,31,8.407468
+292,R Default PFCdPFCm 08,5,40,43,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCdPFCm_8,38,11.618797
+293,R Default PFCdPFCm 09,25,30,45,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCdPFCm_9,37,9.537288
+294,R Default PFCdPFCm 10,14,24,60,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_PFCdPFCm_10,30,7.982469
+295,R Default pCunPCC 01,10,-51,10,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_pCunPCC_1,42,10.768107
+296,R Default pCunPCC 02,16,-58,21,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_pCunPCC_2,41,10.970792
+297,R Default pCunPCC 03,5,-54,24,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_pCunPCC_3,44,13.782129
+298,R Default pCunPCC 04,6,-37,36,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_pCunPCC_4,39,11.194467
+299,R Default pCunPCC 05,7,-57,35,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_pCunPCC_5,30,11.190213
+300,R Default pCunPCC 06,7,-50,45,Default mode,Cortical,R,Schaefer 2018,7Networks_RH_Default_pCunPCC_6,35,11.076695
+301,L Anterior hippocampus,-24,-14,-20,Subcortical,Subcortical,L,Tian 2020 S2,aHIP-lh,10,4.161787
+302,L Posterior hippocampus,-26,-32,-8,Subcortical,Subcortical,L,Tian 2020 S2,pHIP-lh,14,4.252821
+303,L Lateral amygdala,-26,-2,-22,Subcortical,Subcortical,L,Tian 2020 S2,lAMY-lh,13,4.219397
+304,L Medial amygdala,-20,-6,-16,Subcortical,Subcortical,L,Tian 2020 S2,mAMY-lh,11,4.88745
+305,L Posterior thalamus,-14,-26,2,Subcortical,Subcortical,L,Tian 2020 S1,pTHA-lh,16,5.581109
+306,L Anterior thalamus,-8,-14,8,Subcortical,Subcortical,L,Tian 2020 S1,aTHA-lh,13,4.881634
+307,L Nucleus accumbens,-10,14,-6,Subcortical,Subcortical,L,Tian 2020 S1,NAc-lh,13,4.039113
+308,L Globus pallidus,-18,-4,-2,Subcortical,Subcortical,L,Tian 2020 S1,GP-lh,12,5.405837
+309,L Putamen,-24,0,0,Subcortical,Subcortical,L,Tian 2020 S1,PUT-lh,14,5.220287
+310,L Caudate,-12,10,10,Subcortical,Subcortical,L,Tian 2020 S1,CAU-lh,12,4.664687
+311,R Anterior hippocampus,26,-14,-20,Subcortical,Subcortical,R,Tian 2020 S2,aHIP-rh,11,3.971097
+312,R Posterior hippocampus,28,-32,-8,Subcortical,Subcortical,R,Tian 2020 S2,pHIP-rh,10,3.472665
+313,R Lateral amygdala,28,-2,-22,Subcortical,Subcortical,R,Tian 2020 S2,lAMY-rh,10,4.316727
+314,R Medial amygdala,22,-6,-16,Subcortical,Subcortical,R,Tian 2020 S2,mAMY-rh,12,4.906378
+315,R Posterior thalamus,16,-26,2,Subcortical,Subcortical,R,Tian 2020 S1,pTHA-rh,16,6.044902
+316,R Anterior thalamus,10,-14,8,Subcortical,Subcortical,R,Tian 2020 S1,aTHA-rh,17,5.325267
+317,R Nucleus accumbens,12,14,-6,Subcortical,Subcortical,R,Tian 2020 S1,NAc-rh,9,3.729583
+318,R Globus pallidus,20,-4,-2,Subcortical,Subcortical,R,Tian 2020 S1,GP-rh,9,3.990767
+319,R Putamen,26,0,0,Subcortical,Subcortical,R,Tian 2020 S1,PUT-rh,9,3.523837
+320,R Caudate,14,10,10,Subcortical,Subcortical,R,Tian 2020 S1,CAU-rh,14,4.341523
