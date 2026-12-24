@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite ezNetPlot and the underlying datasets used in your analysis. Record the Git commit for reproducibility."
+type: software
+title: "ezNetPlot"
+authors:
+  - family-names: "Chen"
+    given-names: "Jason HJ"
+repository-code: "https://github.com/LairaiChen/ezNetPlot"
+abstract: >-
+  ezNetPlot visualises undirected networks with fixed spatial coordinates in
+  an offline browser and in R. It provides synchronised projections, graph
+  metrics, interactive filtering and vector or hybrid figure export.
+keywords:
+  - spatial networks
+  - network visualisation
+  - R
+  - ggplot2
+  - scientific figures
