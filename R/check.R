@@ -32,6 +32,12 @@ ez_save_settings(styled, preset)
 saved <- jsonlite::read_json(preset)
 stopifnot(is.list(saved$views), is.list(saved$pins), length(saved$pins) == 1L,
           is.null(saved$links), is.null(saved$xyz), is.null(saved$fields))
+# A single view and an empty selection must also survive JSON round trips.
+empty <- file.path(folder, "no-labels.json")
+ez_save_settings(p, empty)
+unlabelled <- jsonlite::read_json(empty)
+stopifnot(identical(unlabelled$views, list("axial")),
+          is.list(unlabelled$pins), length(unlabelled$pins) == 0L)
 restored <- ez_apply(p, preset)
 stopifnot(isTRUE(all.equal(attr(styled, "nc_settings"), attr(restored, "nc_settings"))))
 ez_save(restored, file.path(folder, "plot.svg"), mode = "vector")
