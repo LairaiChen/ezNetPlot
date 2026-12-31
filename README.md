@@ -1,10 +1,14 @@
 # ezNetPlot
 
-Explore a spatial network in your browser, then save the exact view as an editable figure or a runnable R script. The [standalone viewer](website/index.html) is a single HTML file under 400 KiB, including a brain demo. It runs offline without a server, an installation or an R session.
+**Interactive 2D and 3D network visualisation in the browser, with reproducible figures in R.**
+
+Rotate linked views, map network measures to node colour and size, and save the view as an editable figure or a runnable R script. The [offline viewer](website/index.html) fits in one HTML file under 400 KiB, including a brain demo. No installation or R session is needed to use it.
 
 **[Download the viewer](https://github.com/LairaiChen/ezNetPlot/raw/refs/heads/main/website/index.html)** · [Download all files (ZIP)](https://github.com/LairaiChen/ezNetPlot/archive/refs/heads/main.zip) · [User manual](MANUAL.md) · [Examples and data sources](demo/README.md) · [R functions](R/ezNetPlot.R)
 
-If GitHub shows source code, choose **Download raw file**. Open the saved `index.html` in a browser.
+**Start in the browser.** Save `index.html` and open it locally. If GitHub shows source code, choose **Download raw file**. [Try the brain demo](#try-the-brain-demo).
+
+**Start in R.** Extract the ZIP and follow the [R example](#start-in-r) to create a PDF, a reusable settings file and a table of node measures.
 
 [![Three views of the same brain network, with node diameter showing degree and colour showing group membership. Two charts below summarise degree and edge signs.](demo/brain/brain.png)](demo/brain/brain.pdf)
 
