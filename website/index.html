@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ezNetPlot</title>
+<meta name="description" content="Explore 2D and 3D spatial networks offline, calculate node measures and export figures or reproducible R scripts.">
 <style>
 *{box-sizing:border-box}
 :root{--ink:#1d3041;--muted:#667a89;--teal:#087c71;--action:#003969;--line:#e1e7eb;--wash:#f4f7f9;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--wash);font-size:14px}
@@ -481,7 +482,7 @@ A,C,-0.4</code></div>
     </details>
     <details>
       <summary>Choose colours, sizes and measures</summary>
-      <p>Under <strong>Nodes</strong>, open <strong>Colour by</strong> or <strong>Size by</strong>. Choose <strong>Node columns</strong> for imported values or <strong>Network measures</strong> for scores calculated from all input edges. Hover or click to open a submenu. A W marks a weighted score.</p>
+      <p>Under <strong>Nodes</strong>, open <strong>Colour by</strong> or <strong>Size by</strong>. Choose <strong>Node columns</strong> for imported values or <strong>Network measures</strong> for scores calculated from all input edges. Hover or click to open a submenu. With the keyboard, use the arrow keys to navigate, Enter to select and Escape to close. A W marks a weighted score.</p>
       <p>Degree counts neighbours. Strength sums absolute weights. Weighted paths use inverse absolute weights as distances. The global efficiency option maps each node’s contribution and reports the network mean.</p>
       <p>To reduce the effect of extreme values, open <strong>More node options → Percentile thresholds</strong>. Try 5 and 95 for a numeric colour scale. The endpoints cap the colours, preserving the underlying values. Size has separate limits.</p>
     </details>
@@ -498,8 +499,8 @@ A,C,-0.4</code></div>
     <p class="privacy">Files stay in your browser. Interactive HTML and R scripts contain the network, including hidden edges. Settings JSON contains display choices, titles and selected IDs.</p>
   </div>
 </dialog>
-<dialog id="importDialog">
-  <div class="row"><h2>Import network</h2><button class="plain" id="cancelX" data-icon="close" aria-label="Close import"></button></div>
+<dialog id="importDialog" aria-labelledby="importTitle">
+  <div class="row"><h2 id="importTitle">Import network</h2><button class="plain" id="cancelX" data-icon="close" aria-label="Close import"></button></div>
   <p>Choose files or drop them here. All data stays in this browser.</p>
   <div class="pickers">
     <button class="pick" data-kind="nodes" id="nodeButton" data-icon="open"><span>Nodes <small>CSV, TSV, TXT or .node</small><b id="nodeFilename">Choose file</b></span></button>
@@ -617,8 +618,8 @@ A,C,-0.4</code></div>
     </div>
   </form>
 </dialog>
-<dialog id="rcode">
-  <div class="row"><h2>Recreate in R</h2><button id="closeR" class="plain" data-icon="close" aria-label="Close"></button></div>
+<dialog id="rcode" aria-labelledby="rcodeTitle">
+  <div class="row"><h2 id="rcodeTitle">Recreate in R</h2><button id="closeR" class="plain" data-icon="close" aria-label="Close"></button></div>
   <p>Download a complete R script with your mapped data and settings. It runs offline with ggplot2 and jsonlite. Hybrid and raster output use ragg.</p>
   <pre id="snippet"></pre>
   <p>The script and interactive HTML include all network data, even hidden edges. Settings JSON includes titles, display options and selected IDs.</p>
@@ -630,7 +631,18 @@ A,C,-0.4</code></div>
 # Requires ggplot2 >= 3.5.0. Settings & HTML use jsonlite. Hybrid / raster
 # output uses ragg. Optional repelled text uses ggrepel. No web server needed.
 #
-# From the project root, source("R/ezNetPlot.R"). See MANUAL.md for examples.
+# Quick start with the bundled brain network ----
+# Run from the directory containing R, demo and website.
+# source("R/ezNetPlot.R", encoding = "UTF-8")
+# nodes <- read.csv("demo/brain/brain_nodes.csv")
+# edges <- read.csv("demo/brain/brain_edges.csv")
+# p <- eznetplot(nodes, edges, node_colour_by = "weighted_pagerank",
+#                node_size_by = "degree", colour_percentiles = c(5, 95))
+# ez_save(p, "brain.pdf", mode = "vector")
+# ez_save_settings(p, "view.json")
+# ez_export_measures(p, "measures.csv", c("degree", "weighted_pagerank"))
+#
+# A node table and an adjacency matrix ----
 # nodes <- read.csv("nodes.csv", check.names = FALSE)
 # mat <- as.matrix(read.table("network.edge", header = FALSE))
 # p <- eznetplot(nodes, mat, ggplot2::aes(fill = module),

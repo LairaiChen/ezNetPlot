@@ -21,6 +21,9 @@ async function check() {
       return fs.readFile(await (await result).path(), 'utf8');
     };
     assert.equal(await page.locator('article canvas').count(), 3);
+    await id('dataButton').click();
+    await page.getByRole('dialog', { name: 'Import network' }).waitFor();
+    await page.keyboard.press('Escape');
     await id('quickGuide').click();
     await id('guide').getByText('Import your own data').click();
     assert.equal(await id('guide').locator('code:visible').count(), 2);
@@ -57,6 +60,7 @@ async function check() {
     await page.locator('.paletteItem').filter({ hasText: 'NPG' }).click();
     await id('openExport').click();
     await item('R script').click();
+    await page.getByRole('dialog', { name: 'Recreate in R' }).waitFor();
     const settings = JSON.parse(await download('saveR'));
     assert.deepEqual([settings.field, settings.sizeBy, settings.palette],
                      ['@weighted_pagerank', '@degree', 'NPG']);
