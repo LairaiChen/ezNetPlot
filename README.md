@@ -1,81 +1,71 @@
 # ezNetPlot
 
-**A lightweight, offline viewer for 2D and 3D spatial networks.** The entire viewer fits in one **317 KiB HTML file**, including the brain demo and the code for exporting an R script. Open it in a browser, drop in your data and work locally. No installation, server or R session is required.
+Explore a spatial network in your browser, then save the exact view as an editable figure or a runnable R script. The [standalone viewer](website/index.html) is a single HTML file under 400 KiB, including a brain demo. It runs offline without a server, an installation or an R session.
 
-**Automatic scaling preserves the shape of your network.** Each view centres and fits the projected nodes and curved links as you rotate or resize the window. Both axes use the same scale within a view. Your coordinates stay fixed, even when points overlap.
+**[Download the viewer](https://github.com/LairaiChen/ezNetPlot/raw/refs/heads/main/website/index.html)** · [Download all files (ZIP)](https://github.com/LairaiChen/ezNetPlot/archive/refs/heads/main.zip) · [User manual](MANUAL.md) · [Examples and data sources](demo/README.md) · [R functions](R/ezNetPlot.R)
 
-[**Standalone viewer**](website/index.html) · [Download all demos and R code](https://github.com/LairaiChen/ezNetPlot/archive/refs/heads/main.zip) · [Demo guide](demo/README.md) · [Citation](CITATION.cff)
+If GitHub shows source code, choose **Download raw file**. Open the saved `index.html` in a browser.
 
-Choose **Download raw file** on the [viewer page](website/index.html), or right-click the [HTML file](https://raw.githubusercontent.com/LairaiChen/ezNetPlot/main/website/index.html) and choose **Save Link As**. Open `index.html` locally.
+[![Three views of the same brain network, with node diameter showing degree and colour showing group membership. Two charts below summarise degree and edge signs.](demo/brain/brain.png)](demo/brain/brain.pdf)
 
-**Try the built-in demo.** Drag any view to rotate all three, click a node to label it, then set **Edges → Retain strongest** to **40%**. The brain example goes from 3,755 to 1,502 links while all 320 regions stay in place.
+*The brain demo uses 320 atlas regions and 3,755 simulated connections. The charts below the network are added by the [figure script](demo/reproduce.R).* [PDF](demo/brain/brain.pdf) · [Figure settings](demo/brain/publication.json)
 
-[![Three views of a simulated brain network with distributions of degree and the signs of within-group and between-group links.](demo/brain/brain.png)](demo/brain/brain.pdf)
+## Try the brain demo
 
-**Figure 1. Simulated brain connectivity.** The three projections show the same 320 atlas regions and 3,755 simulated links. Colour identifies the group, larger circles indicate more neighbours and opacity decreases with depth. The lower panels summarise the simulation. No participant measurements are included. [PDF](demo/brain/brain.pdf) · [Network settings](demo/brain/publication.json)
+1. Drag one view. All three rotate together. Click a node to label it in each view. Each panel fits the network to the available space and uses the same scale on both axes.
+2. Under **Nodes → Size by → Network measures → Local connectivity & cohesion**, select **Degree**. The diameter now reflects the number of neighbours in the full graph.
+3. Under **Edges**, set **Retain strongest** to **40%**. The display drops to 1,502 connections. Node sizes stay the same because hiding edges leaves the measured graph intact.
+4. Choose **Export → R script** to take the network and display settings into R. For an editable PDF, use **Export → Figure → PDF**.
 
-## Explore and export in the browser
+Open **Quick guide** at the bottom of the viewer for help offline.
 
-| Task | What the viewer does |
+## What can I do with my network?
+
+| Goal | How ezNetPlot handles it |
 | --- | --- |
-| Import a network | Drop a node table alone or add an edge list or symmetric matrix. Check the suggested column matches before plotting. CSV, TSV, plain text and BrainNet `.node` and `.edge` files are supported. |
-| Compare projections | Use a flat XY view or display axial, sagittal and coronal projections together. Rotation, styling and label selections stay linked across views. |
-| See depth and overlap | Fade distant nodes and edges independently. The 3D default is **80% depth fade**. You can also fade by edge length or mean incident edge length. Label repulsion moves text while leaving the nodes in place. |
-| Explore network structure | Colour by category or a continuous measure. Scale node diameter by a numeric column, degree, strength, betweenness or eigenvector centrality. These metrics use the full input graph, so filtering links preserves the comparison. |
-| Inspect dense networks | Rank edges by absolute weight, distinguish positive and negative links, and adjust width, curvature and opacity. During rotation, dense views temporarily draw a subset of links. Releasing the pointer restores every retained link. |
-| Prepare a figure | Edit titles, arrange panels and choose dimensions in millimetres and font sizes in points. Export vector PDF or SVG, or rasterise just the dense edge layer while keeping nodes and text editable. PNG is also available. |
-| Reproduce a view | Save settings as JSON, share an interactive HTML snapshot or download a runnable R script with your data and settings. The standalone [R functions](R/ezNetPlot.R) also work without the viewer. |
+| Compare 2D or 3D positions | Supply X and Y, plus Z for three linked projections. Overlapping nodes keep their coordinates. Rotate the view or move labels to see them more clearly. |
+| Compare two node measures | Map colour and size independently using imported columns or [12 pairs of unweighted and weighted measures](MANUAL.md#network-measures). Preview 29 palettes and cap each numeric scale at chosen percentiles. |
+| Inspect dense networks | During rotation the viewer temporarily samples edges, then restores the full selection on release. We tested rotation with [more than two million edges](MANUAL.md#dense-networks). |
+| Make a figure or share a view | Save vector, raster or hybrid graphics, an interactive HTML snapshot, a settings file, a table of measures or a complete R script. [Compare the exports](MANUAL.md#what-to-share). |
 
-### Use your own data
+Choose **Import data** and load a node table alone, or add an undirected edge list or symmetric matrix. CSV, TSV, plain text and BrainNet `.node` and `.edge` files are supported. See the [input examples](MANUAL.md#import-a-network) for column names and matrix order.
 
-Choose **Import data**. A typical node table has `index`, `label`, `X`, `Y` and optionally `Z`. Additional columns can supply colours, sizes and labels. An undirected edge list has `source`, `target` and optionally `weight`. Use each pair once. In an adjacency matrix, zero means no connection.
-
-To try another dataset, drag both CSV files from [climate](demo/climate/) or [flights](demo/flights/) onto the page. Check the column assignments and choose **Plot network**. Select **Load settings** and open `publication.json` from the same folder.
-
-Imported files are processed in your browser. **Interactive HTML and exported R scripts embed the data.** Check these files before sharing. Settings JSON includes display options and selected node IDs.
+**Before sharing** check what the file contains. Interactive HTML and R scripts include the full network, even edges hidden in the figure. Settings JSON includes titles, column names and selected node IDs.
 
 ## Start in R
 
-Run the following from the extracted project directory. The plotting functions work independently of the website.
+Download and extract the ZIP. Run this example from the directory containing `R`, `website` and `demo`.
 
 ```r
-# Install once if needed
-install.packages(c("ggplot2", "jsonlite", "ragg"))
-
-source("R/ezNetPlot.R")
+# Once, if needed: install.packages(c("ggplot2", "jsonlite"))
+source("R/ezNetPlot.R", encoding = "UTF-8")
 nodes <- read.csv("demo/brain/brain_nodes.csv")
 edges <- read.csv("demo/brain/brain_edges.csv")
-p <- eznetplot(nodes, edges)
-p <- ez_apply(p, "demo/brain/publication.json")
 
-ez_save(p, "brain-network.pdf")
-# ez_interactive(p)  # Optional offline browser session
+p <- eznetplot(nodes, edges,
+               node_colour_by = "weighted_pagerank",
+               node_size_by = "degree",
+               colour_percentiles = c(5, 95))
+ez_save(p, "brain.pdf", mode = "vector")
+ez_save_settings(p, "view.json")
+ez_export_measures(p, "measures.csv", c("degree", "weighted_pagerank"))
 ```
 
-Use ggplot2 3.5 or newer. Settings and interactive HTML use jsonlite. Raster and hybrid output use ragg. Install ggrepel for repelled labels. The [demo guide](demo/README.md) explains settings, display filters, graph metrics and the difference between `ez_save()` and native ggplot2 output.
+Open the same network in the viewer and choose **Load settings** to apply `view.json`. In R, use `ez_apply(p, "view.json")` or open an interactive copy with `ez_interactive(p)`. See the [R guide](MANUAL.md#run-in-r) for dependencies, presets and custom ggplot2 layers.
 
-## More examples
+## Other examples
 
-[![Global temperature synchrony with links coloured by sign, a comparison by separation and a ranking of long-distance connections.](demo/climate/climate.png)](demo/climate/climate.pdf)
+| [Climate](demo/climate/) | [Air traffic](demo/flights/) |
+| --- | --- |
+| [![Temperature synchrony among weather stations, with retained links grouped by distance.](demo/climate/climate.png)](demo/climate/climate.pdf) | [![Observed air traffic in April 2019, with the five busiest routes and airports in the sample.](demo/flights/flights.png)](demo/flights/flights.pdf) |
+| 2,344 weather stations and 23,092 correlations. A hybrid PDF keeps nodes and labels editable over a 600 dpi edge layer. [PDF](demo/climate/climate.pdf) · [Settings](demo/climate/publication.json) | 451 airports, 3,825 routes and 613,908 recorded flights. The PDF is fully vector. [PDF](demo/flights/flights.pdf) · [Settings](demo/flights/publication.json) |
 
-**Figure 2. Temperature synchrony.** The map shows 23,092 retained correlations between 2,344 weather stations. The comparison by distance reflects the selection rules in the [data notes](demo/README.md). Only the edge layer is rasterised in the PDF, at 600 dpi. [PDF](demo/climate/climate.pdf) · [Network settings](demo/climate/publication.json)
-
-[![Observed flights between airports in April 2019 with the five busiest routes and five busiest airports in the selected sample.](demo/flights/flights.png)](demo/flights/flights.pdf)
-
-**Figure 3. Observed air traffic.** The map shows 613,908 recorded flights on 3,825 routes between 451 airports. Rankings cover the retained routes and reflect regional differences in OpenSky coverage. [PDF](demo/flights/flights.pdf) · [Network settings](demo/flights/publication.json)
-
-## Reproduce the figures
-
-The publication presets reproduce the network layers. The [figure script](demo/reproduce.R) adds the panel lettering, calibrated legends, callouts and quantitative comparisons. From the project root, run
-
-```sh
-Rscript --vanilla demo/reproduce.R
-```
-
-Append `brain`, `climate` or `flights` to rebuild one example. The script replaces the matching PDF and 300 dpi PNG in each selected demo folder. The figures are 180 mm wide. The brain and flight PDFs are fully vector. The data files and the original interactive presets remain unchanged.
+To explore either example, drag both CSV files from its folder into the viewer. Choose **Plot network**, then **Load settings** and select `publication.json`. The [demo guide](demo/README.md) explains how to rebuild the complete figures, including the charts and callouts.
 
 ## Citation and data sources
 
-**Jason HJ Chen.** *ezNetPlot* [computer software]. [GitHub repository](https://github.com/LairaiChen/ezNetPlot). Cite the commit used for your analysis. GitHub citation metadata are available in [CITATION.cff](CITATION.cff).
+Jason HJ Chen. *ezNetPlot* [computer software]. [Repository](https://github.com/LairaiChen/ezNetPlot) · [Citation metadata](CITATION.cff)
 
-The examples use the Schaefer and Tian atlases, NOAA GHCN-M temperature records, OpenSky flight observations and OurAirports metadata. See the [source references, selection methods and attribution notices](demo/README.md) before reusing the data. Please cite the underlying sources as well as the software.
+Record the commit used in your analysis. When reusing the examples, cite the underlying atlases and datasets. The [data notes](demo/README.md) cover the Schaefer and Tian atlases, NOAA GHCN-M, OpenSky and OurAirports, including selection criteria and licence notices.
+
+Working on the source? See [how to synchronise and test the standalone files](MANUAL.md#maintaining-the-standalone-files).

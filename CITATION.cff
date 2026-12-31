@@ -7,9 +7,10 @@ authors:
     given-names: "Jason HJ"
 repository-code: "https://github.com/LairaiChen/ezNetPlot"
 abstract: >-
-  ezNetPlot visualises undirected networks with fixed spatial coordinates in
-  an offline browser and in R. It provides synchronised projections, graph
-  metrics, interactive filtering and vector or hybrid figure export.
+  ezNetPlot is an offline browser viewer and R toolkit for undirected spatial
+  networks. It links automatically scaled projections, computes weighted and
+  unweighted network measures, and exports editable figures and runnable R
+  scripts with the network and display settings.
 keywords:
   - spatial networks
   - network visualisation
