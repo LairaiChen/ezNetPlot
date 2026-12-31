@@ -1,4 +1,6 @@
-# ezNetPlot demos
+# ezNetPlot demos and data sources
+
+[Project overview](../README.md) · [User manual](../MANUAL.md) · [Brain](brain/) · [Climate](climate/) · [Flights](flights/)
 
 Open [the offline viewer](../website/index.html) in a browser. It starts with the 320-node brain demo, with the sagittal view on the left and the axial and coronal views alongside it. The viewer includes all 300 cortical and 20 subcortical nodes and their 3,755 simulated connections.
 
@@ -32,60 +34,15 @@ Run `Rscript --vanilla demo/reproduce.R` from the project root to rebuild all th
 
 ## Style and export a figure
 
-Use a pencil beside the figure title or a view heading to rename it. Changing a heading preserves the projection and coordinates. The same editor is available under **Export → Edit titles**.
+See the [user manual](../MANUAL.md#style-and-export-a-figure) for linked views, colour and size controls, percentile limits and figure formats. The [export guide](../MANUAL.md#what-to-share) explains which files contain the full network.
 
-Choose **Nodes → Size by** to use a numeric column or a measure calculated from the full undirected network. **Degree** counts neighbours. **Strength** sums absolute edge weights. **Betweenness** uses unweighted shortest paths, normalised by the number of possible endpoint pairs. **Eigenvector centrality** uses unweighted links and scales the highest value to one. Hiding or filtering edges leaves these measures unchanged. **Node size** sets the largest diameter and **Minimum size** sets the smallest as a fraction of it.
+## Network measures
 
-Set **Opacity by** separately under **Nodes** and **Edges**. For 3D coordinates, both start at **View depth** with **80% fade**. For 2D coordinates, both start at **Uniform**. Explicit opacity mappings and saved choices take precedence. With a spatial mapping, **Maximum opacity** sets the upper limit and **Fade** controls how much opacity is removed. At 80% fade, the farthest node retains 20% of the maximum opacity.
-
-- **View depth** uses the axis perpendicular to each 3D view. Nearer nodes appear more opaque and draw last. Each edge uses its midpoint depth. Rotate the network to see the effect. The near side is positive Z in axial, positive X in sagittal and positive Y in coronal before rotation.
-- **Edge length** fades longer edges. **Mean edge length** fades nodes whose incident edges are longer on average. These modes use straight-line distances across all input links, independent of rotation and filtering. In the geographic demos the coordinates are in degrees, so length describes separation on the flat map. Isolated nodes keep their maximum opacity.
-- The browser and R use the same linear scaling. A constant depth or length produces no fading. Both settings are saved with JSON, interactive HTML and the R script.
-
-In **Export**, preview the selected views, choose a layout and set the page size in millimetres. Choose which text to include and set its size in points. Titles and headings shrink to fit if needed.
-
-- For PDF or SVG, choose **Full vector** to keep everything editable. With **Hybrid**, select **Edges only**, **Nodes only** or **Edges and nodes** under **Rasterise**. The remaining layers, including text, stay vector. **Full raster** and PNG turn the whole page into an image.
-- Tick **Include R script** to download a ZIP containing the figure and a runnable R script. The script embeds the network data. Check before sharing it. For text outside the built-in PDF font, the viewer opens the browser print dialog. Choose **Save as PDF** there. In this case the script downloads separately.
-- **Settings JSON** saves the styling and export choices for reuse with the same data. **Interactive HTML** saves the data and viewer together for offline use.
+The [measure reference](../MANUAL.md#network-measures) lists all 12 unweighted and weighted pairs, R names and CSV conventions. In the brain demo, set **Retain strongest** to **40%**. Degree still uses all 3,755 edges even though 1,502 are visible.
 
 ## Run in R
 
-Start in the project folder that contains `R`, `website` and `demo`. The example uses ggplot2 3.5 or newer and jsonlite. Install ragg for hybrid and raster output, including the climate preset. Install ggrepel for label repulsion. Change `name` to `"climate"` or `"flights"` for the other demos.
-
-```r
-source("R/ezNetPlot.R")
-name <- "brain"
-d <- file.path("demo", name)
-nodes <- read.csv(file.path(d, paste0(name, "_nodes.csv")), fileEncoding = "UTF-8")
-edges <- read.csv(file.path(d, paste0(name, "_edges.csv")), fileEncoding = "UTF-8")
-p <- eznetplot(nodes, edges)
-p <- ez_apply(p, file.path(d, "settings.json"))
-print(p)                                    # Native ggplot2 preview
-# ez_interactive(p)                          # Open the offline viewer
-# ez_save(p, paste0(name, ".pdf"))           # Use the preset layout and export mode
-# ez_save(p, paste0(name, ".svg"), mode = "vector")
-```
-
-With a regular node table, `eznetplot()` starts with an XY view in 2D or axial, sagittal and coronal views in 3D. Set `view = "axial"` for a single projection. Faceted tables start with one projection. Like the import dialog, R recognises common coordinate, label, group, size and opacity column names. Explicit settings take precedence. Pass `mapping = ggplot2::aes()` to skip automatic style mappings.
-
-To reproduce a browser figure, use the same unfiltered data and apply its settings JSON before calling `ez_save()`. This also sets the title. Without a title, the browser uses the imported filename and R uses “Spatial network”. To reproduce the opening brain figure, keep the `ez_apply()` line above. It selects the sagittal view first and a 180 × 100 mm page.
-
-For standard ezNetPlot plots, `ez_save()` matches the viewer’s export layout, including headings, legend, node sizes, labels and layer choices. Vector SVG works directly. Text spacing and antialiasing can vary with fonts and graphics devices. `print()` and `ggplot2::ggsave()` use the native ggplot2 layout. Adding a ggplot2 layer, theme or scale also switches `ez_save()` to this layout so your edits are preserved. You can select it explicitly with `renderer = "ggplot"`. Native ggplot2 SVG needs svglite or Cairo.
-
-To edit the loaded demo in R, pass a partial list to `ez_apply()`. This example preserves the demo style and changes the size mapping, title and page layout.
-
-```r
-p <- ez_apply(p, list(
-  version = 1, sizeBy = "@betweenness", nodeMin = 0.3,
-  titleText = "Brain network", nameAxial = "Superior", layoutMode = "row",
-  figWidth = 180, figHeight = 110, fontTitle = 14, fontView = 10
-))
-ez_save(p, "network.pdf", mode = "hybrid", raster_layers = "edges", dpi = 600)
-```
-
-You can also start with `eznetplot(nodes, edges, node_size_by = "degree")`. Other choices are `"strength"`, `"betweenness"`, `"eigenvector"` and numeric column names. In a settings list, prefix calculated measures with `@` to distinguish them from columns. Use `ez_node_metric(p, "degree")` to inspect the values. The optional `width` and `height` arguments to `ez_save()` use inches.
-
-To switch off the default depth cue, use `ez_apply(p, list(version = 1, alphaBy = "@fixed", edgeAlphaBy = "@fixed"))`. Use `"@depth"` to restore it or `"@length"` to fade by length. When starting a plot in R, the corresponding arguments to `eznetplot()` are `node_alpha_by` and `edge_alpha_by` (each accepts `"fixed"`, `"depth"` or `"length"`), plus `node_fade` and `edge_fade` (0 to 1).
+Follow the [R examples](../MANUAL.md#run-in-r) to load a preset, save a settings file, export measures or open a viewer from R. The [figure script](reproduce.R) adds the charts and callouts shown in the PDFs.
 
 ## Brain · atlas coordinates and simulated connectivity
 
