@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite ezNetPlot and the underlying datasets used in your analysis. Record the Git commit for reproducibility."
+message: "Please cite ezNetPlot as software and credit each atlas or dataset you use. Record the Git commit with your analysis."
 type: software
 title: "ezNetPlot"
 authors:
@@ -14,6 +14,8 @@ abstract: >-
 keywords:
   - spatial networks
   - network visualisation
+  - network measures
+  - brain connectivity
   - R
   - ggplot2
   - scientific figures
